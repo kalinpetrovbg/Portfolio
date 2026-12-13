@@ -6,8 +6,9 @@
   "projects": [
     {
       "name": "LearniKal",
+      "description": "Learn smarter. Grow faster. An AI-powered learning platform that adapts to your knowledge, challenges your skills, and accelerates your growth.",
       "stage": "Application",
-      "availability": "Website & API docs",
+      "availability": "Live AI learning platform",
       "url": "https://learnikal.com/"
     },
     {
