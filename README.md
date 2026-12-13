@@ -44,7 +44,7 @@ The main portfolio is deployed through Cloudflare Pages (project `portfolio`). P
 | RandomDB | Research concept site; no engine or security guarantee claimed |
 | Umera ERP | AI-first ERP ecosystem encompassing ERP, intelligent ERP modules and ERP Store; in active development; public product website |
 | LearniKal | Live AI-powered adaptive learning platform |
-| MovieML | Machine learning recommendation platform; 1.0.0 release candidate; production acceptance and hosted demo pending |
+| MovieML | Machine learning recommendation platform; 1.0.0 release candidate; live demo at [movieml.kalin-petrov.com](https://movieml.kalin-petrov.com/); production acceptance pending |
 | AirFlow ETL | Read-only workflow demo, no public Airflow admin |
 | Football Manager | Live web game at [pythonmanager.duckdns.org](https://pythonmanager.duckdns.org/); continue reviewing application security and persistence |
 | VisitTurkey | Review Django security and persistent database before deployment |

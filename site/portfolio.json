@@ -49,8 +49,8 @@
     {
       "name": "MovieML",
       "stage": "Release candidate",
-      "availability": "Hosted demo planned",
-      "url": "https://github.com/kalinpetrovbg/MovieML",
+      "availability": "Live demo available",
+      "url": "https://movieml.kalin-petrov.com/",
       "description": "A machine learning-powered movie recommendation platform featuring hybrid recommendation algorithms, semantic search, adaptive personalization and explainable recommendations.",
       "logo": "https://kalin-petrov.com/images/projects/movieml.svg",
       "technologies": [
@@ -59,7 +59,8 @@
         "PostgreSQL",
         "pgvector",
         "Machine Learning"
-      ]
+      ],
+      "github": "https://github.com/kalinpetrovbg/MovieML"
     },
     {
       "name": "AirFlow ETL",

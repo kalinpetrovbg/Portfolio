@@ -32,7 +32,7 @@
 - [Umera ERP](https://umera.bg): Umera is a next-generation AI-first ERP ecosystem uniting a full-scale ERP platform, intelligent ERP modules, and an extensible ERP Store. One ecosystem. Unlimited business possibilities. In active development.
 - [Football Manager](https://pythonmanager.duckdns.org/): Web game; Live web game. A football management game where you build your team, play 90-second matches, master your tactics, compete in tournaments and challenge friends in multiplayer mode. [GitHub](https://github.com/kalinpetrovbg/Flask-Football-Manager). Built with Python, Flask and PostgreSQL.
 - [RandomDB](https://github.com/kalinpetrovbg/RandomDB): Research concept; Concept demo planned.
-- [MovieML](https://github.com/kalinpetrovbg/MovieML): A machine learning-powered movie recommendation platform featuring hybrid recommendation algorithms, semantic search, adaptive personalization and explainable recommendations. Release candidate; hosted demo planned. Built with Python, FastAPI, PostgreSQL, pgvector, Machine Learning.
+- [MovieML](https://movieml.kalin-petrov.com/): A machine learning-powered movie recommendation platform featuring hybrid recommendation algorithms, semantic search, adaptive personalization and explainable recommendations. Release candidate; live demo available. Built with Python, FastAPI, PostgreSQL, pgvector, Machine Learning. [GitHub](https://github.com/kalinpetrovbg/MovieML).
 - [AirFlow ETL](https://github.com/kalinpetrovbg/AirFlow-ETL): Data engineering; Workflow demo planned.
 - [VisitTurkey](https://github.com/kalinpetrovbg/Django-VisitTurkey): Web application; Hosted application planned.
 - [Happy Bar & Grill](https://github.com/kalinpetrovbg/React-Happy-Bar-and-Grill): Front-end project; Hosted demo planned.
