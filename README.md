@@ -59,3 +59,7 @@ Machine-readable resources: `site/portfolio.json`, `site/llms.txt`, `site/sitema
 ### Project link policy
 
 Featured order: LearniKal, DiagonalDB, Umera, Football Manager. When a project has a confirmed public deployment, both its artwork and title must link to that deployment, as must its primary `url` in `portfolio.json` and its entry in `llms.txt`. Keep GitHub as a separate source link when available; use the repository as the primary link until a public deployment is confirmed. Keep the visual and machine-readable project order synchronized.
+
+### Professional profile sources
+
+The public LinkedIn profile (https://www.linkedin.com/in/kalin-petrov/) is linked from the site and machine-readable portfolio. The listed qualifications, issuers, issue/expiry months and languages were synchronized from the publicly indexed profile. EGT Digital employment details use the owner's previously supplied career context; earlier roles and education dates are omitted until the owner provides the complete profile export. AWS and Microsoft credentials are explicitly historical as listed. The portfolio does not automatically scrape LinkedIn.

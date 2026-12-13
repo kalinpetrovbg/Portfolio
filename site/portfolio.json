@@ -73,19 +73,68 @@
   ],
   "certifications": [
     {
-      "name": "Python Diploma",
-      "issuer": "SoftUni",
+      "name": "Python Web Developer",
+      "issuer": "Software University (SoftUni)",
+      "issued": "2022-01",
       "url": "https://kalin-petrov.com/certificates/python-diploma.jpg"
     },
     {
-      "name": "Machine Learning Certificate",
-      "issuer": "SoftUni",
+      "name": "Machine Learning",
+      "issuer": "Software University (SoftUni)",
+      "issued": "2021-12",
       "url": "https://kalin-petrov.com/certificates/machine-learning.jpg"
+    },
+    {
+      "name": "PCAP – Certified Associate Python Programmer",
+      "issuer": "Python Institute",
+      "issued": "2024-04"
     },
     {
       "name": "AWS Certified Cloud Practitioner",
       "issuer": "Amazon Web Services",
-      "verification": "Not yet provided"
+      "issued": "2022-11",
+      "expires": "2025-11",
+      "status": "Expired as listed on LinkedIn"
+    },
+    {
+      "name": "Microsoft Certified Systems Administrator: Data Engineering with Azure",
+      "issuer": "Microsoft",
+      "issued": "2022-01",
+      "expires": "2024-01",
+      "status": "Expired as listed on LinkedIn"
+    }
+  ],
+  "linkedin": "https://www.linkedin.com/in/kalin-petrov/",
+  "location": "Sofia, Bulgaria",
+  "experience": [
+    {
+      "employer": "EGT Digital",
+      "title": "Python Developer",
+      "start": "2024-11",
+      "end": null,
+      "location": "Sofia, Bulgaria",
+      "focus": [
+        "Data migration",
+        "Backend engineering",
+        "ETL",
+        "API integration",
+        "Database tooling"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Software University (SoftUni)"
+    }
+  ],
+  "languages": [
+    {
+      "name": "Bulgarian",
+      "proficiency": "Native or bilingual proficiency"
+    },
+    {
+      "name": "English",
+      "proficiency": "Full professional proficiency"
     }
   ]
 }

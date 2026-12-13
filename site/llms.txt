@@ -6,6 +6,15 @@
 - [Machine-readable portfolio](https://kalin-petrov.com/portfolio.json)
 - [GitHub](https://github.com/kalinpetrovbg)
 
+- [LinkedIn](https://www.linkedin.com/in/kalin-petrov/)
+
+## Professional experience
+- Python Developer, EGT Digital (November 2024 – present), Sofia, Bulgaria. Focus: data migration, backend engineering, ETL, database tooling and API integration.
+
+## Education and languages
+- Software University (SoftUni)
+- Bulgarian: native or bilingual proficiency; English: full professional proficiency.
+
 ## Projects
 - [LearniKal](https://learnikal.com/): Application; Website & API docs.
 - [DiagonalDB](https://github.com/kalinpetrovbg/DiagonalDB): Research prototype; Documentation / demo planned.
@@ -20,6 +29,8 @@
 - [Job Hunt Scraper](https://github.com/kalinpetrovbg/job-hunt-scraper): Automation; Hosted demo planned.
 
 ## Credentials
-- [Python Diploma](https://kalin-petrov.com/certificates/python-diploma.jpg)
-- [Machine Learning Certificate](https://kalin-petrov.com/certificates/machine-learning.jpg)
-- AWS Certified Cloud Practitioner (verification link not yet supplied).
+- [Python Web Developer](https://kalin-petrov.com/certificates/python-diploma.jpg) — Software University (SoftUni), issued 2022-01.
+- [Machine Learning](https://kalin-petrov.com/certificates/machine-learning.jpg) — Software University (SoftUni), issued 2021-12.
+- PCAP – Certified Associate Python Programmer — Python Institute, issued 2024-04.
+- AWS Certified Cloud Practitioner — Amazon Web Services, issued 2022-11; expired 2025-11 as listed on LinkedIn.
+- Microsoft Certified Systems Administrator: Data Engineering with Azure — Microsoft, issued 2022-01; expired 2024-01 as listed on LinkedIn.
