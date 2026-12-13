@@ -28,10 +28,11 @@
     {
       "name": "Football Manager",
       "stage": "Web game",
-      "availability": "Hosted application planned",
-      "url": "https://github.com/kalinpetrovbg/Flask-Football-Manager",
+      "availability": "Live web game",
+      "url": "https://pythonmanager.duckdns.org/",
       "description": "A football management game where you build your team, play quick matches, compete in tournaments and challenge friends in multiplayer mode.",
-      "logo": "https://kalin-petrov.com/images/projects/pythonmanager-logo.webp"
+      "logo": "https://kalin-petrov.com/images/projects/pythonmanager-logo.webp",
+      "github": "https://github.com/kalinpetrovbg/Flask-Football-Manager"
     },
     {
       "name": "RandomDB",

@@ -46,7 +46,7 @@ The main portfolio is deployed through Cloudflare Pages (project `portfolio`). P
 | LearniKal | Live AI-powered adaptive learning platform |
 | Movies Recommendation System | Review dependencies and deploy FastAPI demo |
 | AirFlow ETL | Read-only workflow demo, no public Airflow admin |
-| Football Manager | Review Flask app and persistence; database-backed hosting; optional independent domain |
+| Football Manager | Live web game at [pythonmanager.duckdns.org](https://pythonmanager.duckdns.org/); continue reviewing application security and persistence |
 | VisitTurkey | Review Django security and persistent database before deployment |
 | Happy Bar & Grill | Static frontend build and Cloudflare Pages |
 | Weather Forecast | Review data API and hosting requirements |
