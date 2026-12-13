@@ -43,7 +43,8 @@
       "name": "RandomDB",
       "stage": "Research concept",
       "availability": "Concept demo planned",
-      "url": "https://github.com/kalinpetrovbg/RandomDB"
+      "url": "https://github.com/kalinpetrovbg/RandomDB",
+      "logo": "https://kalin-petrov.com/images/projects/randomdb-logo.webp"
     },
     {
       "name": "Movies Recommendation System",

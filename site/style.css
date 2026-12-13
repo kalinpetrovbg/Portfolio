@@ -35,3 +35,9 @@
 
 /* Light backing preserves contrast of the approved dark-navy wordmark. */
 .featured-grid .pythonmanager-art .brand-art-frame{background:#edf1f8;border-radius:10px;padding:5px}.featured-grid .pythonmanager-art .brand-art-frame img{filter:none;max-height:100%;width:100%;height:auto;object-fit:contain}
+
+/* Consistent logo area for the secondary project cards; featured cards remain unchanged. */
+.grid > .project > .art{height:156px}
+.grid .brand-art-frame{padding:10px 24px 24px}
+.grid .brand-art-wide .brand-art-frame img{width:auto;height:auto;max-height:100%;max-width:100%;object-fit:contain}
+@media(max-width:550px){.grid > .project > .art{height:144px}.grid .brand-art-frame{padding:10px 20px 24px}}
