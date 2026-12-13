@@ -63,10 +63,10 @@
       "github": "https://github.com/kalinpetrovbg/MovieML"
     },
     {
-      "name": "AirFlow ETL",
-      "stage": "Data engineering",
-      "availability": "Workflow demo planned",
-      "url": "https://github.com/kalinpetrovbg/AirFlow-ETL"
+      "name": "Job Hunt Scraper",
+      "stage": "Automation",
+      "availability": "Hosted demo planned",
+      "url": "https://github.com/kalinpetrovbg/job-hunt-scraper"
     },
     {
       "name": "VisitTurkey",
@@ -87,10 +87,10 @@
       "url": "https://github.com/kalinpetrovbg/weather-forecast"
     },
     {
-      "name": "Job Hunt Scraper",
-      "stage": "Automation",
-      "availability": "Hosted demo planned",
-      "url": "https://github.com/kalinpetrovbg/job-hunt-scraper"
+      "name": "AirFlow ETL",
+      "stage": "Data engineering",
+      "availability": "Workflow demo planned",
+      "url": "https://github.com/kalinpetrovbg/AirFlow-ETL"
     }
   ],
   "certifications": [
