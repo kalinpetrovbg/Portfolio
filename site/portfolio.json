@@ -75,33 +75,16 @@
     {
       "name": "Python Web Developer",
       "issuer": "Software University (SoftUni)",
-      "issued": "2022-01",
       "url": "https://kalin-petrov.com/certificates/python-diploma.jpg"
     },
     {
       "name": "Machine Learning",
       "issuer": "Software University (SoftUni)",
-      "issued": "2021-12",
       "url": "https://kalin-petrov.com/certificates/machine-learning.jpg"
     },
     {
       "name": "PCAP – Certified Associate Python Programmer",
-      "issuer": "Python Institute",
-      "issued": "2024-04"
-    },
-    {
-      "name": "AWS Certified Cloud Practitioner",
-      "issuer": "Amazon Web Services",
-      "issued": "2022-11",
-      "expires": "2025-11",
-      "status": "Expired as listed on LinkedIn"
-    },
-    {
-      "name": "Microsoft Certified Systems Administrator: Data Engineering with Azure",
-      "issuer": "Microsoft",
-      "issued": "2022-01",
-      "expires": "2024-01",
-      "status": "Expired as listed on LinkedIn"
+      "issuer": "Python Institute"
     }
   ],
   "linkedin": "https://www.linkedin.com/in/kalin-petrov/",
@@ -112,19 +95,100 @@
       "title": "Python Developer",
       "start": "2024-11",
       "end": null,
+      "industry": "iGaming",
+      "summary": "Developing Python solutions in the iGaming technology sector.",
+      "responsibilities": [
+        "Data migration and validation workflows",
+        "API integration and database tooling",
+        "ETL orchestration and automated testing"
+      ],
+      "source": "LinkedIn export; responsibilities retained from the existing owner-supplied portfolio"
+    },
+    {
+      "employer": "HF Markets",
+      "title": "Python Developer",
+      "start": "2023-02",
+      "end": "2024-10",
+      "industry": "Fintech & online trading",
+      "summary": "Developed and maintained web applications for a global online trading platform.",
+      "responsibilities": [
+        "Implemented new functionality and enhanced existing features.",
+        "Resolved bugs and improved platform stability and performance."
+      ]
+    },
+    {
+      "employer": "DXC Technology",
+      "title": "Python Developer",
+      "start": "2021-11",
+      "end": "2023-02",
+      "industry": "Automotive · Continental ADAS",
+      "summary": "Worked within the German Continental ADAS team on software solutions for vehicle autonomy.",
+      "responsibilities": [
+        "Designed and developed software applications for autonomous driving technologies.",
+        "Collaborated with cross-functional teams to integrate and test new features."
+      ]
+    },
+    {
+      "employer": "Motion Software",
+      "title": "Junior Python Developer",
+      "start": "2021-05",
+      "end": "2021-10",
+      "industry": "Financial software",
+      "summary": "Contributed to financial software for the UK market using Python and Django.",
+      "responsibilities": [
+        "Assisted with web application development and maintenance.",
+        "Gained hands-on full-stack development experience."
+      ]
+    },
+    {
+      "employer": "ChairPro Bulgaria",
+      "title": "Marketing Manager",
+      "start": "2016-02",
+      "end": "2021-05",
+      "industry": "Retail & office furniture",
       "location": "Sofia, Bulgaria",
-      "focus": [
-        "Data migration",
-        "Backend engineering",
-        "ETL",
-        "API integration",
-        "Database tooling"
+      "summary": "Led marketing strategy for a retailer specializing in ergonomic chairs and office solutions.",
+      "responsibilities": [
+        "Managed digital campaigns across social media, SEO and email marketing.",
+        "Aligned marketing initiatives with business objectives and analyzed market trends and customer insights.",
+        "Oversaw promotional materials and content."
+      ]
+    },
+    {
+      "employer": "Office 1 International",
+      "title": "Marketing Manager",
+      "start": "2010-04",
+      "end": "2016-02",
+      "industry": "Office supplies",
+      "location": "Sofia, Bulgaria",
+      "summary": "Led integrated marketing activities for an international office supplies company.",
+      "responsibilities": [
+        "Planned marketing strategies and managed a team of marketing professionals.",
+        "Coordinated sales support, lead generation and market research.",
+        "Led advertising campaigns, marketing collateral and product launches."
       ]
     }
   ],
   "education": [
     {
-      "institution": "Software University (SoftUni)"
+      "institution": "Software University (SoftUni)",
+      "program": "Python Full-Stack Developer, Computer Software Engineering"
+    },
+    {
+      "institution": "Software University (SoftUni)",
+      "program": "Machine Learning and Artificial Intelligence"
+    },
+    {
+      "institution": "New Bulgarian University",
+      "program": "Master’s Degree, Law",
+      "start": "2009",
+      "end": "2016"
+    },
+    {
+      "institution": "Sofia University St. Kliment Ohridski",
+      "program": "Bachelor, History",
+      "start": "2005",
+      "end": "2009"
     }
   ],
   "languages": [
@@ -136,5 +200,11 @@
       "name": "English",
       "proficiency": "Full professional proficiency"
     }
-  ]
+  ],
+  "topSkills": [
+    "DiagonalDB",
+    "Extract, Transform, Load (ETL)",
+    "Apache Kafka"
+  ],
+  "professionalSummary": "Python developer with experience in iGaming, fintech and automotive software, and an earlier career in marketing management."
 }

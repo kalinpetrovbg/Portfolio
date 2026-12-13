@@ -9,10 +9,21 @@
 - [LinkedIn](https://www.linkedin.com/in/kalin-petrov/)
 
 ## Professional experience
-- Python Developer, EGT Digital (November 2024 – present), Sofia, Bulgaria. Focus: data migration, backend engineering, ETL, database tooling and API integration.
+- Python Developer, EGT Digital (Nov 2024 – Present): Developing Python solutions in the iGaming technology sector. Data migration and validation workflows API integration and database tooling ETL orchestration and automated testing
+- Python Developer, HF Markets (Feb 2023 – Oct 2024): Developed and maintained web applications for a global online trading platform. Implemented new functionality and enhanced existing features. Resolved bugs and improved platform stability and performance.
+- Python Developer, DXC Technology (Nov 2021 – Feb 2023): Worked within the German Continental ADAS team on software solutions for vehicle autonomy. Designed and developed software applications for autonomous driving technologies. Collaborated with cross-functional teams to integrate and test new features.
+- Junior Python Developer, Motion Software (May 2021 – Oct 2021): Contributed to financial software for the UK market using Python and Django. Assisted with web application development and maintenance. Gained hands-on full-stack development experience.
+- Marketing Manager, ChairPro Bulgaria (Feb 2016 – May 2021): Led marketing strategy for a retailer specializing in ergonomic chairs and office solutions. Managed digital campaigns across social media, SEO and email marketing. Aligned marketing initiatives with business objectives and analyzed market trends and customer insights. Oversaw promotional materials and content.
+- Marketing Manager, Office 1 International (Apr 2010 – Feb 2016): Led integrated marketing activities for an international office supplies company. Planned marketing strategies and managed a team of marketing professionals. Coordinated sales support, lead generation and market research. Led advertising campaigns, marketing collateral and product launches.
 
-## Education and languages
-- Software University (SoftUni)
+## Education
+- Software University (SoftUni) — Python Full-Stack Developer, Computer Software Engineering.
+- Software University (SoftUni) — Machine Learning and Artificial Intelligence.
+- New Bulgarian University — Master’s Degree, Law (2009–2016).
+- Sofia University St. Kliment Ohridski — Bachelor, History (2005–2009).
+
+## Top skills and languages
+- DiagonalDB, Extract, Transform, Load (ETL), Apache Kafka.
 - Bulgarian: native or bilingual proficiency; English: full professional proficiency.
 
 ## Projects
@@ -29,8 +40,6 @@
 - [Job Hunt Scraper](https://github.com/kalinpetrovbg/job-hunt-scraper): Automation; Hosted demo planned.
 
 ## Credentials
-- [Python Web Developer](https://kalin-petrov.com/certificates/python-diploma.jpg) — Software University (SoftUni), issued 2022-01.
-- [Machine Learning](https://kalin-petrov.com/certificates/machine-learning.jpg) — Software University (SoftUni), issued 2021-12.
-- PCAP – Certified Associate Python Programmer — Python Institute, issued 2024-04.
-- AWS Certified Cloud Practitioner — Amazon Web Services, issued 2022-11; expired 2025-11 as listed on LinkedIn.
-- Microsoft Certified Systems Administrator: Data Engineering with Azure — Microsoft, issued 2022-01; expired 2024-01 as listed on LinkedIn.
+- [Python Web Developer](https://kalin-petrov.com/certificates/python-diploma.jpg) — Software University (SoftUni).
+- [Machine Learning](https://kalin-petrov.com/certificates/machine-learning.jpg) — Software University (SoftUni).
+- PCAP – Certified Associate Python Programmer — Python Institute.
