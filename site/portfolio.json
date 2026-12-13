@@ -19,9 +19,10 @@
       "url": "https://github.com/kalinpetrovbg/DiagonalDB"
     },
     {
-      "name": "Umera",
-      "stage": "Product project",
-      "availability": "Public website",
+      "name": "Umera ERP",
+      "description": "An AI-first ERP platform built to unify business operations, intelligent analytics and automation across finance, sales, procurement, inventory, manufacturing and HR. Combines native ERP capabilities with intelligent integration of existing enterprise systems.",
+      "stage": "AI-first ERP",
+      "availability": "In active development",
       "url": "https://umera.bg"
     },
     {

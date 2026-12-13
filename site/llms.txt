@@ -29,7 +29,7 @@
 ## Projects
 - [LearniKal](https://learnikal.com/): Learn smarter. Grow faster. An AI-powered learning platform that adapts to your knowledge, challenges your skills, and accelerates your growth. Live AI learning platform.
 - [DiagonalDB](https://github.com/kalinpetrovbg/DiagonalDB): Beyond Rows. Beyond Columns. An AI agents-first database built in Rust for autonomous coordination, state reconciliation and native conflict detection. One diagonal query reveals unresolved contracts, mismatches and overdue tasks. Working research prototype; Runnable demos & AgentBench results. [Documentation](https://github.com/kalinpetrovbg/DiagonalDB/blob/main/docs/README.md), [AgentBench](https://github.com/kalinpetrovbg/DiagonalDB/blob/main/docs/agentbench.md).
-- [Umera](https://umera.bg): Product project; Public website.
+- [Umera ERP](https://umera.bg): An AI-first ERP platform built to unify business operations, intelligent analytics and automation across finance, sales, procurement, inventory, manufacturing and HR. Combines native ERP capabilities with intelligent integration of existing enterprise systems. In active development.
 - [Football Manager](https://github.com/kalinpetrovbg/Flask-Football-Manager): Web game; Hosted application planned. A football management game where you build your team, play quick matches, compete in tournaments and challenge friends in multiplayer mode.
 - [RandomDB](https://github.com/kalinpetrovbg/RandomDB): Research concept; Concept demo planned.
 - [Movies Recommendation System](https://github.com/kalinpetrovbg/Movies-Recommendation-System): API project; Hosted demo planned.

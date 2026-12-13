@@ -32,7 +32,7 @@ After deployment, the Cloudflare dashboard provides a public URL. A purchased do
 
 ## Updating projects
 
-Edit the project cards in `site/index.html`. The current portfolio includes public personal projects and the public Umera product website. SoftUni coursework is represented by the two original certificates, not project cards. Private repositories are intentionally not exposed. The footer links to this portfolio source. Research-stage projects are labeled accordingly.
+Edit the project cards in `site/index.html`. The current portfolio includes public personal projects and the Umera AI-first ERP platform, linked through its public product website. SoftUni coursework is represented by the two original certificates, not project cards. Private repositories are intentionally not exposed. The footer links to this portfolio source. Research-stage projects are labeled accordingly.
 
 ## Deployment roadmap
 
@@ -42,7 +42,7 @@ The main portfolio is deployed through Cloudflare Pages (project `portfolio`). P
 |---|---|
 | DiagonalDB | Working AI agents-first database prototype; runnable local demos, published documentation and AgentBench correctness results; public hosted demo not yet confirmed |
 | RandomDB | Research concept site; no engine or security guarantee claimed |
-| Umera | Existing product website |
+| Umera ERP | AI-first ERP and intelligent ERP integration platform in active development; public product website |
 | LearniKal | Live AI-powered adaptive learning platform |
 | Movies Recommendation System | Review dependencies and deploy FastAPI demo |
 | AirFlow ETL | Read-only workflow demo, no public Airflow admin |
