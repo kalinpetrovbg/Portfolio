@@ -1,6 +1,6 @@
 # Kalin Petrov — Portfolio
 
-A responsive, single-page portfolio of public projects and learning collections. The new static site lives in `site/` and uses HTML, CSS and original inline SVG concept illustrations (not product screenshots). No framework, JavaScript, build step or runtime dependencies are required. The previous Streamlit implementation remains in the repository.
+A responsive professional portfolio with 11 personal projects, experience, skills and certifications. The new static site lives in `site/` and uses HTML, CSS and original inline SVG concept illustrations (not product screenshots). No framework, JavaScript, build step or runtime dependencies are required. The previous Streamlit implementation remains in the repository.
 
 ## Local preview
 
@@ -32,4 +32,26 @@ After deployment, the Cloudflare dashboard provides a public URL. A purchased do
 
 ## Updating projects
 
-Edit the project cards in `site/index.html`. The current portfolio includes public personal repositories, excluding the portfolio itself as a card, plus the public Umera product website. Private repositories are intentionally not exposed. The footer links to this portfolio source. Research-stage projects are labeled accordingly.
+Edit the project cards in `site/index.html`. The current portfolio includes public personal projects and the public Umera product website. SoftUni coursework is represented by the two original certificates, not project cards. Private repositories are intentionally not exposed. The footer links to this portfolio source. Research-stage projects are labeled accordingly.
+
+## Deployment roadmap
+
+The main portfolio is deployed through Cloudflare Pages (project `portfolio`). Project availability labels distinguish existing websites from planned demonstrations. The target is zero incremental hosting cost wherever practical, using provider free tiers within their limits. No unprovisioned subdomain is linked as live.
+
+| Project | Proposed next step |
+|---|---|
+| DiagonalDB | Static interactive demonstration of implemented reconciliation behavior; native deployment separately if needed |
+| RandomDB | Research concept site; no engine or security guarantee claimed |
+| Umera | Existing product website |
+| LearniKal | Existing website and API docs |
+| Movies Recommendation System | Review dependencies and deploy FastAPI demo |
+| AirFlow ETL | Read-only workflow demo, no public Airflow admin |
+| Football Manager | Review Flask app and persistence; database-backed hosting; optional independent domain |
+| VisitTurkey | Review Django security and persistent database before deployment |
+| Happy Bar & Grill | Static frontend build and Cloudflare Pages |
+| Weather Forecast | Review data API and hosting requirements |
+| Job Hunt Scraper | Review source terms and create a safe demo |
+
+Hosting accounts, credentials, DNS and live endpoints must be verified before changing any availability labels. Free-tier limits and pricing may change. CV, LinkedIn and AWS verification links are intentionally not invented.
+
+Machine-readable resources: `site/portfolio.json`, `site/llms.txt`, `site/sitemap.xml`, and `site/robots.txt`.

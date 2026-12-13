@@ -1,0 +1,91 @@
+{
+  "name": "Kalin Petrov",
+  "website": "https://kalin-petrov.com/",
+  "role": "Python developer / software engineer",
+  "github": "https://github.com/kalinpetrovbg",
+  "projects": [
+    {
+      "name": "DiagonalDB",
+      "stage": "Research prototype",
+      "availability": "Documentation / demo planned",
+      "url": "https://github.com/kalinpetrovbg/DiagonalDB"
+    },
+    {
+      "name": "RandomDB",
+      "stage": "Research concept",
+      "availability": "Concept demo planned",
+      "url": "https://github.com/kalinpetrovbg/RandomDB"
+    },
+    {
+      "name": "Umera",
+      "stage": "Product project",
+      "availability": "Public website",
+      "url": "https://umera.bg"
+    },
+    {
+      "name": "LearniKal",
+      "stage": "Application",
+      "availability": "Website & API docs",
+      "url": "https://learnikal.com/"
+    },
+    {
+      "name": "Movies Recommendation System",
+      "stage": "API project",
+      "availability": "Hosted demo planned",
+      "url": "https://github.com/kalinpetrovbg/Movies-Recommendation-System"
+    },
+    {
+      "name": "AirFlow ETL",
+      "stage": "Data engineering",
+      "availability": "Workflow demo planned",
+      "url": "https://github.com/kalinpetrovbg/AirFlow-ETL"
+    },
+    {
+      "name": "Football Manager",
+      "stage": "Web game",
+      "availability": "Hosted application planned",
+      "url": "https://github.com/kalinpetrovbg/Flask-Football-Manager"
+    },
+    {
+      "name": "VisitTurkey",
+      "stage": "Web application",
+      "availability": "Hosted application planned",
+      "url": "https://github.com/kalinpetrovbg/Django-VisitTurkey"
+    },
+    {
+      "name": "Happy Bar & Grill",
+      "stage": "Front-end project",
+      "availability": "Hosted demo planned",
+      "url": "https://github.com/kalinpetrovbg/React-Happy-Bar-and-Grill"
+    },
+    {
+      "name": "Weather Forecast",
+      "stage": "Utility",
+      "availability": "Hosted demo planned",
+      "url": "https://github.com/kalinpetrovbg/weather-forecast"
+    },
+    {
+      "name": "Job Hunt Scraper",
+      "stage": "Automation",
+      "availability": "Hosted demo planned",
+      "url": "https://github.com/kalinpetrovbg/job-hunt-scraper"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Python Diploma",
+      "issuer": "SoftUni",
+      "url": "https://kalin-petrov.com/certificates/python-diploma.jpg"
+    },
+    {
+      "name": "Machine Learning Certificate",
+      "issuer": "SoftUni",
+      "url": "https://kalin-petrov.com/certificates/machine-learning.jpg"
+    },
+    {
+      "name": "AWS Certified Cloud Practitioner",
+      "issuer": "Amazon Web Services",
+      "verification": "Not yet provided"
+    }
+  ]
+}

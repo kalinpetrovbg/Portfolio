@@ -1,0 +1,25 @@
+# Kalin Petrov — software engineering portfolio
+
+> Python development, data engineering, database research and enterprise software.
+
+- [Portfolio](https://kalin-petrov.com/)
+- [Machine-readable portfolio](https://kalin-petrov.com/portfolio.json)
+- [GitHub](https://github.com/kalinpetrovbg)
+
+## Projects
+- [DiagonalDB](https://github.com/kalinpetrovbg/DiagonalDB): Research prototype; Documentation / demo planned.
+- [RandomDB](https://github.com/kalinpetrovbg/RandomDB): Research concept; Concept demo planned.
+- [Umera](https://umera.bg): Product project; Public website.
+- [LearniKal](https://learnikal.com/): Application; Website & API docs.
+- [Movies Recommendation System](https://github.com/kalinpetrovbg/Movies-Recommendation-System): API project; Hosted demo planned.
+- [AirFlow ETL](https://github.com/kalinpetrovbg/AirFlow-ETL): Data engineering; Workflow demo planned.
+- [Football Manager](https://github.com/kalinpetrovbg/Flask-Football-Manager): Web game; Hosted application planned.
+- [VisitTurkey](https://github.com/kalinpetrovbg/Django-VisitTurkey): Web application; Hosted application planned.
+- [Happy Bar & Grill](https://github.com/kalinpetrovbg/React-Happy-Bar-and-Grill): Front-end project; Hosted demo planned.
+- [Weather Forecast](https://github.com/kalinpetrovbg/weather-forecast): Utility; Hosted demo planned.
+- [Job Hunt Scraper](https://github.com/kalinpetrovbg/job-hunt-scraper): Automation; Hosted demo planned.
+
+## Credentials
+- [Python Diploma](https://kalin-petrov.com/certificates/python-diploma.jpg)
+- [Machine Learning Certificate](https://kalin-petrov.com/certificates/machine-learning.jpg)
+- AWS Certified Cloud Practitioner (verification link not yet supplied).

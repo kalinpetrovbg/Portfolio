@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kalin-petrov.com/sitemap.xml
