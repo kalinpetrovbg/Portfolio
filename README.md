@@ -40,7 +40,7 @@ The main portfolio is deployed through Cloudflare Pages (project `portfolio`). P
 
 | Project | Proposed next step |
 |---|---|
-| DiagonalDB | Static interactive demonstration of implemented reconciliation behavior; native deployment separately if needed |
+| DiagonalDB | Working AI agents-first database prototype; runnable local demos, published documentation and AgentBench correctness results; public hosted demo not yet confirmed |
 | RandomDB | Research concept site; no engine or security guarantee claimed |
 | Umera | Existing product website |
 | LearniKal | Live AI-powered adaptive learning platform |
