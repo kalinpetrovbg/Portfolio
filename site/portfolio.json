@@ -30,7 +30,7 @@
       "stage": "Web game",
       "availability": "Live web game",
       "url": "https://pythonmanager.duckdns.org/",
-      "description": "A football management game where you build your team, play quick matches, compete in tournaments and challenge friends in multiplayer mode.",
+      "description": "A football management game where you build your team, play 90-second matches, master your tactics, compete in tournaments and challenge friends in multiplayer mode.",
       "logo": "https://kalin-petrov.com/images/projects/pythonmanager-logo.webp",
       "github": "https://github.com/kalinpetrovbg/Flask-Football-Manager",
       "technologies": [
