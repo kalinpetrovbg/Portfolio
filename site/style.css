@@ -32,3 +32,6 @@
 .featured-grid .project-body{padding-left:0;min-width:0}
 @media(max-width:850px) and (min-width:551px){.featured-grid .project.featured .art{width:92px;flex-basis:92px;padding-inline:8px}.featured-grid .brand-art-frame{height:64px}.featured-grid .brand-art:not(.brand-art-wide) .brand-art-frame img{width:62px;height:62px}}
 @media(max-width:550px){.featured-grid .project.featured .art{width:88px;flex-basis:88px;padding:20px 8px 12px;gap:9px}.featured-grid .brand-art-frame{height:60px}.featured-grid .brand-art:not(.brand-art-wide) .brand-art-frame img{width:56px;height:56px}.featured-grid .project-body{padding:17px 14px 17px 0}.featured-grid .project h3{font-size:21px}}
+
+/* Light backing preserves contrast of the approved dark-navy wordmark. */
+.featured-grid .pythonmanager-art .brand-art-frame{background:#edf1f8;border-radius:10px;padding:5px}.featured-grid .pythonmanager-art .brand-art-frame img{filter:none;max-height:100%;width:100%;height:auto;object-fit:contain}

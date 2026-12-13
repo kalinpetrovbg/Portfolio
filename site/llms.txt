@@ -30,7 +30,7 @@
 - [LearniKal](https://learnikal.com/): Learn smarter. Grow faster. An AI-powered learning platform that adapts to your knowledge, challenges your skills, and accelerates your growth. Live AI learning platform.
 - [DiagonalDB](https://github.com/kalinpetrovbg/DiagonalDB): Research prototype; Documentation / demo planned.
 - [Umera](https://umera.bg): Product project; Public website.
-- [Football Manager](https://github.com/kalinpetrovbg/Flask-Football-Manager): Web game; Hosted application planned.
+- [Football Manager](https://github.com/kalinpetrovbg/Flask-Football-Manager): Web game; Hosted application planned. A football management game where you build your team, play quick matches, compete in tournaments and challenge friends in multiplayer mode.
 - [RandomDB](https://github.com/kalinpetrovbg/RandomDB): Research concept; Concept demo planned.
 - [Movies Recommendation System](https://github.com/kalinpetrovbg/Movies-Recommendation-System): API project; Hosted demo planned.
 - [AirFlow ETL](https://github.com/kalinpetrovbg/AirFlow-ETL): Data engineering; Workflow demo planned.
