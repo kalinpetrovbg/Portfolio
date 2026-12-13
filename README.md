@@ -43,7 +43,7 @@ The main portfolio is deployed through Cloudflare Pages (project `portfolio`). P
 | DiagonalDB | Static interactive demonstration of implemented reconciliation behavior; native deployment separately if needed |
 | RandomDB | Research concept site; no engine or security guarantee claimed |
 | Umera | Existing product website |
-| LearniKal | Existing website and API docs |
+| LearniKal | Live AI-powered adaptive learning platform |
 | Movies Recommendation System | Review dependencies and deploy FastAPI demo |
 | AirFlow ETL | Read-only workflow demo, no public Airflow admin |
 | Football Manager | Review Flask app and persistence; database-backed hosting; optional independent domain |

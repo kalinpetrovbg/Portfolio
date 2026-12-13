@@ -27,7 +27,7 @@
 - Bulgarian: native or bilingual proficiency; English: full professional proficiency.
 
 ## Projects
-- [LearniKal](https://learnikal.com/): Application; Website & API docs.
+- [LearniKal](https://learnikal.com/): Learn smarter. Grow faster. An AI-powered learning platform that adapts to your knowledge, challenges your skills, and accelerates your growth. Live AI learning platform.
 - [DiagonalDB](https://github.com/kalinpetrovbg/DiagonalDB): Research prototype; Documentation / demo planned.
 - [Umera](https://umera.bg): Product project; Public website.
 - [Football Manager](https://github.com/kalinpetrovbg/Flask-Football-Manager): Web game; Hosted application planned.
