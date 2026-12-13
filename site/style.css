@@ -11,3 +11,6 @@
 .profile-portrait img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:contain;border-radius:20px;border:1px solid #45516a;box-shadow:0 18px 48px #080c1873}
 @media(max-width:850px){.hero .profile-portrait{grid-row:1;width:min(100%,200px);justify-self:start;margin:0 0 8px}}
 @media(max-width:550px){.hero .profile-portrait{width:min(100%,154px)}.profile-portrait img{border-radius:14px}}
+
+/* Original project brand assets, displayed without distortion. */
+.brand-art-frame{aspect-ratio:420/172;display:flex;align-items:center;justify-content:center;padding:24px 24px 32px}.brand-art-frame img{display:block;width:auto;height:auto;max-width:100%;max-height:100%;object-fit:contain;filter:drop-shadow(0 6px 12px #080c1840)}.brand-art:not(.brand-art-wide) .brand-art-frame img{width:clamp(72px,20%,112px);aspect-ratio:1}.brand-art-wide .brand-art-frame img{width:min(68%,240px);max-height:90%;object-fit:contain}@media(max-width:550px){.brand-art-frame{padding:18px 20px 27px}}
