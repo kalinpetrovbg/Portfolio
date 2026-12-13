@@ -21,3 +21,14 @@
 .brand-art:not(.brand-art-wide) .brand-art-frame img{width:76px;height:76px}
 .brand-art-wide .brand-art-frame img{width:min(68%,184px);height:auto;max-height:100%}
 @media(max-width:550px){.project .art,.project.featured .art{height:108px}.brand-art-frame{padding:10px 20px 18px}.brand-art:not(.brand-art-wide) .brand-art-frame img{width:66px;height:66px}}
+
+/* Featured projects: compact side-by-side logo and description, no banner. */
+.featured-grid .project.featured{flex-direction:row;align-items:stretch}
+.featured-grid .project.featured .art{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:12px;width:116px;height:auto;flex:0 0 116px;background:none;border:0;padding:24px 12px 16px;overflow:visible}
+.featured-grid .brand-art-frame{width:100%;height:76px;padding:0;flex-shrink:0}
+.featured-grid .brand-art:not(.brand-art-wide) .brand-art-frame img{width:72px;height:72px}
+.featured-grid .brand-art-wide .brand-art-frame img{width:100%;height:auto;max-height:76px}
+.featured-grid .art-index{position:static;font-size:9px;white-space:nowrap;letter-spacing:0}
+.featured-grid .project-body{padding-left:0;min-width:0}
+@media(max-width:850px) and (min-width:551px){.featured-grid .project.featured .art{width:92px;flex-basis:92px;padding-inline:8px}.featured-grid .brand-art-frame{height:64px}.featured-grid .brand-art:not(.brand-art-wide) .brand-art-frame img{width:62px;height:62px}}
+@media(max-width:550px){.featured-grid .project.featured .art{width:88px;flex-basis:88px;padding:20px 8px 12px;gap:9px}.featured-grid .brand-art-frame{height:60px}.featured-grid .brand-art:not(.brand-art-wide) .brand-art-frame img{width:56px;height:56px}.featured-grid .project-body{padding:17px 14px 17px 0}.featured-grid .project h3{font-size:21px}}
