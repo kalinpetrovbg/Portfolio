@@ -47,10 +47,19 @@
       "logo": "https://kalin-petrov.com/images/projects/randomdb-logo.webp"
     },
     {
-      "name": "Movies Recommendation System",
-      "stage": "API project",
+      "name": "MovieML",
+      "stage": "Release candidate",
       "availability": "Hosted demo planned",
-      "url": "https://github.com/kalinpetrovbg/Movies-Recommendation-System"
+      "url": "https://github.com/kalinpetrovbg/MovieML",
+      "description": "A machine learning-powered movie recommendation platform featuring hybrid recommendation algorithms, semantic search, adaptive personalization and explainable recommendations.",
+      "logo": "https://kalin-petrov.com/images/projects/movieml.svg",
+      "technologies": [
+        "Python",
+        "FastAPI",
+        "PostgreSQL",
+        "pgvector",
+        "Machine Learning"
+      ]
     },
     {
       "name": "AirFlow ETL",
