@@ -55,3 +55,7 @@ The main portfolio is deployed through Cloudflare Pages (project `portfolio`). P
 Hosting accounts, credentials, DNS and live endpoints must be verified before changing any availability labels. Free-tier limits and pricing may change. CV, LinkedIn and AWS verification links are intentionally not invented.
 
 Machine-readable resources: `site/portfolio.json`, `site/llms.txt`, `site/sitemap.xml`, and `site/robots.txt`.
+
+### Project link policy
+
+Featured order: LearniKal, DiagonalDB, Umera, Football Manager. When a project has a confirmed public deployment, both its artwork and title must link to that deployment, as must its primary `url` in `portfolio.json` and its entry in `llms.txt`. Keep GitHub as a separate source link when available; use the repository as the primary link until a public deployment is confirmed. Keep the visual and machine-readable project order synchronized.

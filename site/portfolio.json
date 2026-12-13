@@ -5,16 +5,16 @@
   "github": "https://github.com/kalinpetrovbg",
   "projects": [
     {
+      "name": "LearniKal",
+      "stage": "Application",
+      "availability": "Website & API docs",
+      "url": "https://learnikal.com/"
+    },
+    {
       "name": "DiagonalDB",
       "stage": "Research prototype",
       "availability": "Documentation / demo planned",
       "url": "https://github.com/kalinpetrovbg/DiagonalDB"
-    },
-    {
-      "name": "RandomDB",
-      "stage": "Research concept",
-      "availability": "Concept demo planned",
-      "url": "https://github.com/kalinpetrovbg/RandomDB"
     },
     {
       "name": "Umera",
@@ -23,10 +23,16 @@
       "url": "https://umera.bg"
     },
     {
-      "name": "LearniKal",
-      "stage": "Application",
-      "availability": "Website & API docs",
-      "url": "https://learnikal.com/"
+      "name": "Football Manager",
+      "stage": "Web game",
+      "availability": "Hosted application planned",
+      "url": "https://github.com/kalinpetrovbg/Flask-Football-Manager"
+    },
+    {
+      "name": "RandomDB",
+      "stage": "Research concept",
+      "availability": "Concept demo planned",
+      "url": "https://github.com/kalinpetrovbg/RandomDB"
     },
     {
       "name": "Movies Recommendation System",
@@ -39,12 +45,6 @@
       "stage": "Data engineering",
       "availability": "Workflow demo planned",
       "url": "https://github.com/kalinpetrovbg/AirFlow-ETL"
-    },
-    {
-      "name": "Football Manager",
-      "stage": "Web game",
-      "availability": "Hosted application planned",
-      "url": "https://github.com/kalinpetrovbg/Flask-Football-Manager"
     },
     {
       "name": "VisitTurkey",

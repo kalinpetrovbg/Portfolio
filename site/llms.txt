@@ -7,13 +7,13 @@
 - [GitHub](https://github.com/kalinpetrovbg)
 
 ## Projects
-- [DiagonalDB](https://github.com/kalinpetrovbg/DiagonalDB): Research prototype; Documentation / demo planned.
-- [RandomDB](https://github.com/kalinpetrovbg/RandomDB): Research concept; Concept demo planned.
-- [Umera](https://umera.bg): Product project; Public website.
 - [LearniKal](https://learnikal.com/): Application; Website & API docs.
+- [DiagonalDB](https://github.com/kalinpetrovbg/DiagonalDB): Research prototype; Documentation / demo planned.
+- [Umera](https://umera.bg): Product project; Public website.
+- [Football Manager](https://github.com/kalinpetrovbg/Flask-Football-Manager): Web game; Hosted application planned.
+- [RandomDB](https://github.com/kalinpetrovbg/RandomDB): Research concept; Concept demo planned.
 - [Movies Recommendation System](https://github.com/kalinpetrovbg/Movies-Recommendation-System): API project; Hosted demo planned.
 - [AirFlow ETL](https://github.com/kalinpetrovbg/AirFlow-ETL): Data engineering; Workflow demo planned.
-- [Football Manager](https://github.com/kalinpetrovbg/Flask-Football-Manager): Web game; Hosted application planned.
 - [VisitTurkey](https://github.com/kalinpetrovbg/Django-VisitTurkey): Web application; Hosted application planned.
 - [Happy Bar & Grill](https://github.com/kalinpetrovbg/React-Happy-Bar-and-Grill): Front-end project; Hosted demo planned.
 - [Weather Forecast](https://github.com/kalinpetrovbg/weather-forecast): Utility; Hosted demo planned.
