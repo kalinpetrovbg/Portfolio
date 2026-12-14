@@ -67,9 +67,9 @@
     {
       "name": "Job Hunt Scraper",
       "stage": "Automation",
-      "availability": "Live demo available",
+      "availability": "DEV.BG listings",
       "url": "https://kalinpetrovbg.github.io/job-hunt-scraper/",
-      "description": "A Scrapy pipeline turns Python job listings into a searchable dashboard. Explore sample roles and filter by company or work mode.",
+      "description": "Search a snapshot of Python jobs from DEV.BG. Filter by company or work mode and open the original listing for details.",
       "logo": "https://kalin-petrov.com/images/projects/job-hunt-scraper-logo.png",
       "technologies": [
         "Python",
