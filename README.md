@@ -40,7 +40,7 @@ The main portfolio is deployed through Cloudflare Pages (project `portfolio`). P
 
 | Project | Proposed next step |
 |---|---|
-| DiagonalDB | Working AI agents-first database prototype; runnable local demos, published documentation and AgentBench correctness results; public hosted demo not yet confirmed |
+| [DiagonalDB](https://kalinpetrovbg.github.io/DiagonalDB/) | Version 1.0.0 with a local agent server, a [browser demo](https://kalinpetrovbg.github.io/DiagonalDB/#playground) and published AgentBench results |
 | RandomDB | Research concept site; no engine or security guarantee claimed |
 | Umera ERP | AI-first ERP ecosystem encompassing ERP, intelligent ERP modules and ERP Store; in active development; public product website |
 | LearniKal | Live AI-powered adaptive learning platform |

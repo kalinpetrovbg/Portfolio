@@ -14,9 +14,9 @@
     {
       "name": "DiagonalDB",
       "description": "Beyond Rows. Beyond Columns. An AI agents-first database built in Rust for autonomous coordination, state reconciliation and native conflict detection. One diagonal query reveals unresolved contracts, mismatches and overdue tasks.",
-      "stage": "Working research prototype",
-      "availability": "Runnable demos & AgentBench results",
-      "url": "https://github.com/kalinpetrovbg/DiagonalDB"
+      "stage": "Database v1.0.0",
+      "availability": "Interactive demo available",
+      "url": "https://kalinpetrovbg.github.io/DiagonalDB/"
     },
     {
       "name": "Umera ERP",
