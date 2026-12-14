@@ -42,3 +42,4 @@
 .grid .brand-art-wide .brand-art-frame img{width:auto;height:auto;max-height:100%;max-width:100%;object-fit:contain}
 @media(max-width:550px){.grid > .project > .art{height:144px}.grid .brand-art-frame{padding:10px 20px 24px}}
 .project h3 .diagonaldb-suffix{color:#42E8BC}
+.project h3 .learnikal-suffix{color:#4f46e5}
