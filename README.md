@@ -46,7 +46,7 @@ The main portfolio is deployed through Cloudflare Pages (project `portfolio`). P
 | LearniKal | Live AI-powered adaptive learning platform |
 | MovieML | Machine learning recommendation platform; 1.0.0 release candidate; live demo at [movieml.kalin-petrov.com](https://movieml.kalin-petrov.com/); production acceptance pending |
 | Job Hunt Scraper | Review source terms and create a safe demo |
-| Football Manager | Live web game at [pythonmanager.duckdns.org](https://pythonmanager.duckdns.org/); continue reviewing application security and persistence |
+| Football Manager | Live web game at [pythonmanager.duckdns.org](https://pythonmanager.duckdns.org/), installable PWA and [Android TWA project](https://github.com/kalinpetrovbg/Football-Manager/tree/main/android) with test APK/AAB builds; release signing and Play Store publication pending |
 | VisitTurkey | Review Django security and persistent database before deployment |
 | Happy Bar & Grill | Static frontend build and Cloudflare Pages |
 | Weather Forecast | Review data API and hosting requirements |

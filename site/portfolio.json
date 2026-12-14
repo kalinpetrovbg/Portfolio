@@ -27,17 +27,20 @@
     },
     {
       "name": "Football Manager",
-      "stage": "Web game",
-      "availability": "Live web game",
+      "stage": "Web & Android game",
+      "availability": "Live web game · Installable PWA",
       "url": "https://pythonmanager.duckdns.org/",
-      "description": "A football management game where you build your team, play 90-second matches, master your tactics, compete in tournaments and challenge friends in multiplayer mode.",
+      "description": "A football management game where you build your team, play 90-second matches, master your tactics, compete in tournaments and challenge friends in multiplayer mode. Available as an installable mobile web app (PWA), with an Android version built using Trusted Web Activity (TWA).",
       "logo": "https://kalin-petrov.com/images/projects/pythonmanager-logo.webp",
-      "github": "https://github.com/kalinpetrovbg/Flask-Football-Manager",
+      "github": "https://github.com/kalinpetrovbg/Football-Manager",
       "technologies": [
         "Python",
         "Flask",
-        "PostgreSQL"
-      ]
+        "PostgreSQL",
+        "PWA",
+        "Android TWA"
+      ],
+      "android": "https://github.com/kalinpetrovbg/Football-Manager/tree/main/android"
     },
     {
       "name": "RandomDB",
