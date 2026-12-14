@@ -67,9 +67,17 @@
     {
       "name": "Job Hunt Scraper",
       "stage": "Automation",
-      "availability": "Hosted demo planned",
-      "url": "https://github.com/kalinpetrovbg/job-hunt-scraper",
-      "logo": "https://kalin-petrov.com/images/projects/job-hunt-scraper-logo.png"
+      "availability": "Live demo available",
+      "url": "https://kalinpetrovbg.github.io/job-hunt-scraper/",
+      "description": "A Scrapy pipeline turns Python job listings into a searchable dashboard. Explore sample roles and filter by company or work mode.",
+      "logo": "https://kalin-petrov.com/images/projects/job-hunt-scraper-logo.png",
+      "technologies": [
+        "Python",
+        "Scrapy",
+        "JavaScript",
+        "GitHub Actions"
+      ],
+      "github": "https://github.com/kalinpetrovbg/job-hunt-scraper"
     },
     {
       "name": "VisitTurkey",
