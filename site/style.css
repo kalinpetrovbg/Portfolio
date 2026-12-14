@@ -43,3 +43,7 @@
 @media(max-width:550px){.grid > .project > .art{height:144px}.grid .brand-art-frame{padding:10px 20px 24px}}
 .project h3 .diagonaldb-suffix{color:#42E8BC}
 .project h3 .learnikal-suffix{color:#4f46e5}
+
+/* Compact horizontal wordmarks for projects 07–11. */
+.grid .compact-logo-art .brand-art-frame img{max-width:min(100%,180px);max-height:76px}
+@media(max-width:550px){.grid .compact-logo-art .brand-art-frame img{max-width:min(100%,160px);max-height:66px}}
