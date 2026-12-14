@@ -42,5 +42,3 @@
 .grid .brand-art-wide .brand-art-frame img{width:auto;height:auto;max-height:100%;max-width:100%;object-fit:contain}
 @media(max-width:550px){.grid > .project > .art{height:144px}.grid .brand-art-frame{padding:10px 20px 24px}}
 
-/* Compact light logo badges for the remaining project cards. */
-.grid .light-logo-art .brand-art-frame img{border-radius:8px;filter:none}
