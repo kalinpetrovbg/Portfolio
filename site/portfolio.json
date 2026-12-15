@@ -45,7 +45,7 @@
       "name": "Weather Route",
       "stage": "Route planning",
       "availability": "Live demo available",
-      "url": "https://weather-route-kalin.kalinpetrovbg.chatgpt.site",
+      "url": "https://kalinpetrovbg.github.io/Weather-Route/",
       "description": "A weather-aware road trip planner combining route alternatives, interactive maps, and hourly forecasts matched to estimated arrival times along the journey.",
       "logo": "https://kalin-petrov.com/images/projects/weather-route-logo.svg",
       "technologies": [
