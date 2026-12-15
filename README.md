@@ -50,7 +50,7 @@ The main portfolio is deployed through Cloudflare Pages (project `portfolio`). P
 | VisitTurkey | Review Django security and persistent database before deployment |
 | KalinBet | Private event-driven iGaming engineering prototype; no public demo |
 | [Weather Route](https://kalinpetrovbg.github.io/Weather-Route/) | Weather-aware road trip planner with arrival-time forecasts, alternative routes and a live demo; review public provider terms before scaling |
-| PDF-RAG-Chat | Private document retrieval and AI application; no public demo |
+| [AskMyPDF](https://github.com/kalinpetrovbg/Ask-My-PDF) | PDF question answering with RAG; browser edition in development |
 
 Hosting accounts, credentials, DNS and live endpoints must be verified before changing any availability labels. Free-tier limits and pricing may change. CV, LinkedIn and AWS verification links are intentionally not invented.
 

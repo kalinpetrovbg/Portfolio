@@ -124,11 +124,11 @@
       "logo": "https://kalin-petrov.com/images/projects/randomdb-logo.webp"
     },
     {
-      "name": "PDF-RAG-Chat",
+      "name": "AskMyPDF",
       "stage": "AI application",
-      "availability": "Private repository · no public demo",
-      "description": "A retrieval-augmented generation application for asking questions about PDF documents, with semantic search, vector indexing and context-based AI responses.",
-      "logo": "https://kalin-petrov.com/images/projects/pdf-rag-chat.svg",
+      "availability": "Browser edition in development",
+      "description": "A PDF question-answering application using retrieval-augmented generation, semantic search, vector indexing and source-grounded AI responses.",
+      "logo": "https://kalin-petrov.com/images/projects/askmypdf.svg",
       "technologies": [
         "Python",
         "Streamlit",
@@ -136,7 +136,9 @@
         "SentenceTransformers",
         "OpenAI"
       ],
-      "visibility": "private"
+      "visibility": "public",
+      "url": "https://github.com/kalinpetrovbg/Ask-My-PDF",
+      "github": "https://github.com/kalinpetrovbg/Ask-My-PDF"
     }
   ],
   "certifications": [
