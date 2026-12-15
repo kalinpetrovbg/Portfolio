@@ -42,11 +42,21 @@
       ]
     },
     {
-      "name": "RandomDB",
-      "stage": "Research concept",
-      "availability": "Concept demo planned",
-      "url": "https://github.com/kalinpetrovbg/RandomDB",
-      "logo": "https://kalin-petrov.com/images/projects/randomdb-logo.webp"
+      "name": "Weather Route",
+      "stage": "Route planning",
+      "availability": "Live demo available",
+      "url": "https://weather-route-kalin.kalinpetrovbg.chatgpt.site",
+      "description": "A weather-aware road trip planner combining route alternatives, interactive maps, and hourly forecasts matched to estimated arrival times along the journey.",
+      "logo": "https://kalin-petrov.com/images/projects/weather-route-logo.svg",
+      "technologies": [
+        "Python",
+        "Streamlit",
+        "JavaScript",
+        "OSRM",
+        "Open-Meteo",
+        "OpenStreetMap"
+      ],
+      "github": "https://github.com/kalinpetrovbg/Weather-Route"
     },
     {
       "name": "MovieML",
@@ -94,21 +104,11 @@
       "logo": "https://kalin-petrov.com/images/projects/happy-bar-grill-logo.png"
     },
     {
-      "name": "Weather Route",
-      "stage": "Route planning",
-      "availability": "Live demo available",
-      "url": "https://weather-route-kalin.kalinpetrovbg.chatgpt.site",
-      "description": "A weather-aware road trip planner combining route alternatives, interactive maps, and hourly forecasts matched to estimated arrival times along the journey.",
-      "logo": "https://kalin-petrov.com/images/projects/weather-route-logo.svg",
-      "technologies": [
-        "Python",
-        "Streamlit",
-        "JavaScript",
-        "OSRM",
-        "Open-Meteo",
-        "OpenStreetMap"
-      ],
-      "github": "https://github.com/kalinpetrovbg/Weather-Route"
+      "name": "RandomDB",
+      "stage": "Research concept",
+      "availability": "Concept demo planned",
+      "url": "https://github.com/kalinpetrovbg/RandomDB",
+      "logo": "https://kalin-petrov.com/images/projects/randomdb-logo.webp"
     },
     {
       "name": "AirFlow ETL",
