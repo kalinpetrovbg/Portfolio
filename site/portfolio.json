@@ -144,7 +144,7 @@
       "stage": "AI application",
       "availability": "Live browser edition",
       "description": "A PDF question-answering application with local document extraction, semantic search and optional on-device AI answers, with page-level sources.",
-      "logo": "https://kalin-petrov.com/images/projects/askmypdf.svg?v=2",
+      "logo": "https://kalin-petrov.com/images/projects/askmypdf.svg?v=3",
       "technologies": [
         "Python",
         "Streamlit",
