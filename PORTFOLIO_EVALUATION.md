@@ -18,7 +18,7 @@
 
 **Обхват и ограничения на R2:** потвърдени 15 лични репозитория и прегледан HEAD на всички тях плюс Umera ERP. Weather Route е продължение на Weather Forecast; старият идентификатор остава в историческия baseline. Проверени са избрани файлове, актуален workflow и резултатите от CI. Не са стартирани самостоятелно всички тестове или браузърни сценарии; не е проверен Cloudflare production deployment. Сайтът все още показва изтрития AirFlow ETL в изходния код, въпреки че не е в актуалния GitHub инвентар.
 
-**Обхват и ограничения на R3:** проверени последните commits на 15 лични репозитория и Umera ERP. Всички HEAD освен Weather Route и самия регистър Portfolio съвпадат с R2. Weather Route има Android Java/WebView проект със saved trips, system sharing, store assets и privacy policy, и мърджнат PR #1 с JavaScript functional tests, browser E2E, autocomplete и resilience. 11 Python и 13 JavaScript теста са успешно изпълнени в CI; първият browser job е блокиран от несъвместимост с Ubuntu 26.04, коригирана чрез Ubuntu 24.04. При записването E2E и deployment след мърджа не са потвърдени. Не е изпълнен native Android build/device test; няма доказателство за публикуване в Google Play. Няма повторно изпълнение на останалите приложения.
+**Обхват и ограничения на R3:** проверени последните commits на 15 лични репозитория и Umera ERP. Всички HEAD освен Weather Route и самия регистър Portfolio съвпадат с R2. Weather Route има Android Java/WebView проект със saved trips, system sharing, store assets и privacy policy, и мърджнат PR #1 с JavaScript functional tests, browser E2E, autocomplete и resilience. 11 Python и 13 JavaScript теста са успешно изпълнени в CI; първият browser job е блокиран от несъвместимост с Ubuntu 26.04, коригирана чрез Ubuntu 24.04. Последваща проверка потвърди успешно изпълнение на E2E в CI на същия feature commit след корекцията; deployment след мърджа остава непотвърден. Не е изпълнен native Android build/device test; няма доказателство за публикуване в Google Play. Няма повторно изпълнение на останалите приложения.
 
 ## 1. Класация по стойност за IT портфолио
 
@@ -95,10 +95,10 @@ Umera ERP не е същият проект като Umera-Webpage. Основн
 ### 4. Weather Route — 9.1/10
 
 - **Технологии и силни страни:** Python, Streamlit, JavaScript, OSRM, Open-Meteo, OpenStreetMap, Android Java/WebView, Gradle, Node.js, Playwright, GitHub Actions. Геопространствен анализ по очакван час на преминаване, до две междинни точки, алтернативи, сравнение при по-късно тръгване, часови зони и DST, кеширане, двуезичен autocomplete след три символа, keyboard/touch selection, native sharing и локални любими маршрути в Android.
-- **Доказателства:** [Android implementation](https://github.com/kalinpetrovbg/Weather-Route/commit/8b767004969cb84c274cea389dc0c6ef8cb0ee22), [PR #1 — merged](https://github.com/kalinpetrovbg/Weather-Route/pull/1), [merge commit](https://github.com/kalinpetrovbg/Weather-Route/commit/336cfd283b7e9dc2f6ce39a9519b50f06048ee7e), [CI — 11 Python + 13 JS tests passed, browser installation failed](https://github.com/kalinpetrovbg/Weather-Route/actions/runs/49527564748), [corrected CI](https://github.com/kalinpetrovbg/Weather-Route/actions/runs/49528171924), [reliability analysis](https://github.com/kalinpetrovbg/Weather-Route/blob/main/docs/reliability.md).
-- **Промяна:** 7.8 → 9.1 IT (+1.3; +5.6 baseline); 7.8 → 9.0 стек (+1.2; +4.5 baseline); 9.0 → 9.5 представяне (+0.5; +6.0 baseline). Ранг 7 → 4. Оценката включва Android реализацията и доказаните functional tests, но не присъжда пълен кредит за непотвърдените browser tests.
-- **Ограничения:** 9 E2E сценария × 2 viewport конфигурации са имплементирани, но успешното изпълнение още не е потвърдено; не е проверен Android APK/AAB build, native instrumentation или Google Play publication. Публичните услуги са без доказана SLA, няма live traffic, rest stops или гаранция за безопасно пътуване. Не е измерена реалната точност на прогнозите.
-- **Следващи подобрения:** успешно CI/deploy и native Android build/device tests; паритет Python/JS; измерени latency, availability и forecast accuracy; допълнителни сценарии за прекъсвания, престой и ограничения на доставчиците.
+- **Доказателства:** [Android implementation](https://github.com/kalinpetrovbg/Weather-Route/commit/8b767004969cb84c274cea389dc0c6ef8cb0ee22), [PR #1 — merged](https://github.com/kalinpetrovbg/Weather-Route/pull/1), [merge commit](https://github.com/kalinpetrovbg/Weather-Route/commit/336cfd283b7e9dc2f6ce39a9519b50f06048ee7e), [CI — 11 Python + 13 JS tests passed, browser installation failed](https://github.com/kalinpetrovbg/Weather-Route/actions/runs/49527564748), [corrected CI — Python, JS, E2E success](https://github.com/kalinpetrovbg/Weather-Route/actions/runs/49528158348), [reliability analysis](https://github.com/kalinpetrovbg/Weather-Route/blob/main/docs/reliability.md).
+- **Промяна:** 7.8 → 9.1 IT (+1.3; +5.6 baseline); 7.8 → 9.0 стек (+1.2; +4.5 baseline); 9.0 → 9.5 представяне (+0.5; +6.0 baseline). Ранг 7 → 4. Оценката включва Android реализацията и доказаните functional tests, както и успешните browser tests; production deployment и native Android проверките остават отделни.
+- **Ограничения:** 9 E2E сценария × 2 viewport конфигурации са успешно изпълнени в CI; не е проверен Android APK/AAB build, native instrumentation или Google Play publication. Публичните услуги са без доказана SLA, няма live traffic, rest stops или гаранция за безопасно пътуване. Не е измерена реалната точност на прогнозите.
+- **Следващи подобрения:** потвърден main deployment и native Android build/device tests; паритет Python/JS; измерени latency, availability и forecast accuracy; допълнителни сценарии за прекъсвания, престой и ограничения на доставчиците.
 
 ### 5. Kalin-Bet — 9.0/10
 
@@ -184,7 +184,7 @@ Umera ERP не е същият проект като Umera-Webpage. Основн
 | Завършеност на проектите | 7.5 | 8.1 | +0.6 |
 | Обща оценка | 9.0 | 9.2 | +0.2 |
 
-Общата оценка **9.2/10 (+0.1 спрямо R2; +0.2 baseline)** е качествена, не средноаритметична. Android приложението, функционалните тестове, надеждността и документацията на Weather Route повишават инженерната сложност, завършеността и представянето. Оригиналността и технологичното разнообразие остават без промяна. Всички индивидуални оценки извън Weather Route са запазени; Umera ERP е отделно. Не се счита за доказано успешно E2E изпълнение или production deployment преди потвърждение.
+Общата оценка **9.2/10 (+0.1 спрямо R2; +0.2 baseline)** е качествена, не средноаритметична. Android приложението, функционалните тестове, надеждността и документацията на Weather Route повишават инженерната сложност, завършеността и представянето. Оригиналността и технологичното разнообразие остават без промяна. Всички индивидуални оценки извън Weather Route са запазени; Umera ERP е отделно. E2E е потвърдено на feature commit; production deployment след мърджа остава непотвърден.
 
 ### Препоръчана подредба на Featured Projects
 
@@ -205,7 +205,7 @@ Umera ERP не е същият проект като Umera-Webpage. Основн
 | 2026-12-15 | 15 лични репозитория + Umera ERP отделно | 9.0 | — | Начална оценка; AirFlow-ETL (1.0/2.0/1.0) и Apache-Airflow (0.0/0.0/0.0) са изключени след съобщеното им изтриване. |
 | 2026-12-15 (R2) | 15 лични репозитория + Umera ERP отделно | 9.1 | +0.1 | Weather Forecast → Weather Route; IT +4.3, стек +3.3, представяне +5.5; успешен CI и GitHub Pages deployment. |
 
-| 2026-12-15 (R3) | 15 лични репозитория + Umera ERP отделно | 9.2 | +0.1 | Android, autocomplete, functional tests, resilience, E2E suite implemented; E2E/deploy pending verification. |
+| 2026-12-15 (R3) | 15 лични репозитория + Umera ERP отделно | 9.2 | +0.1 | Android, autocomplete, functional tests, resilience, E2E suite passed; main deployment pending verification. |
 
 #### Неизменяем baseline: 2026-12-15
 
@@ -312,7 +312,7 @@ Umera ERP не е същият проект като Umera-Webpage. Основн
 | 2026-12-15 (R2) | Weather Route (formerly weather-forecast) | [Features](https://github.com/kalinpetrovbg/Weather-Route/commit/256b13e8ca7b2677eadef06774350ee29024f9d8), [deploy commit](https://github.com/kalinpetrovbg/Weather-Route/commit/f06e6c2fb9eaee22219a023259b7e0782cc6bb13), [CI/deploy success](https://github.com/kalinpetrovbg/Weather-Route/actions/runs/49516527518) | Маршрутни прогнози по ETA, алтернативи, междинни точки, тестове, двуезично демо и документация | +4.3 | +3.3 | +5.5 | Разширена функционалност и проверен CI/deploy; ранг 14 → 7. |
 | 2026-12-15 (R2) | Portfolio | [Weather Route link/metadata](https://github.com/kalinpetrovbg/Portfolio/commit/178de8660ed4b191598e28f239495c6a14a60afb) | Обновена карта, лого и URL; регистър на оценките | 0.0 | 0.0 | 0.0 | Няма достатъчна промяна за индивидуална преоценка; останала е карта към изтрит AirFlow ETL. |
 
-| 2026-12-15 (R3) | Weather Route | [Android](https://github.com/kalinpetrovbg/Weather-Route/commit/8b767004969cb84c274cea389dc0c6ef8cb0ee22), [PR #1](https://github.com/kalinpetrovbg/Weather-Route/pull/1), [CI](https://github.com/kalinpetrovbg/Weather-Route/actions/runs/49527564748) | Android, autocomplete, English default, functional tests, API resilience, Playwright suite | +1.3 | +1.2 | +0.5 | 24 успешно изпълнени Python/JS теста; 18 E2E изпълнения непотвърдени. Ранг 7 → 4. |
+| 2026-12-15 (R3) | Weather Route | [Android](https://github.com/kalinpetrovbg/Weather-Route/commit/8b767004969cb84c274cea389dc0c6ef8cb0ee22), [PR #1](https://github.com/kalinpetrovbg/Weather-Route/pull/1), [CI](https://github.com/kalinpetrovbg/Weather-Route/actions/runs/49527564748) | Android, autocomplete, English default, functional tests, API resilience, Playwright suite | +1.3 | +1.2 | +0.5 | 24 успешно изпълнени Python/JS теста и 18 E2E изпълнения ([CI success](https://github.com/kalinpetrovbg/Weather-Route/actions/runs/49528158348)). Ранг 7 → 4. |
 
 #### Правила за бъдеща оценка
 
