@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="112" viewBox="0 0 300 112" role="img" aria-labelledby="title">
+  <title id="title">DrawAsPro</title>
+  <svg x="6" y="21" width="70" height="70" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36"><rect width="36" height="36" rx="10" fill="#6c49ef"/><g stroke="white" fill="none" stroke-linejoin="round" stroke-width="2.4"><path d="M7 11 18 5l11 6-11 6z" fill="#c6b8ff"/><path d="m7 17 11 6 11-6M7 23l11 6 11-6"/></g></svg>
+  <text x="88" y="70" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="40" letter-spacing="-1.6" fill="#f1f5f9">DrawAs<tspan fill="#ad9aff">Pro</tspan></text>
+</svg>

@@ -42,6 +42,22 @@
       ]
     },
     {
+      "name": "DrawAsPro",
+      "stage": "Diagram editor",
+      "availability": "Live editor",
+      "url": "https://kalinpetrovbg.github.io/Draw-As-Pro/",
+      "description": "Draw flowcharts in your browser, turn sketches into shapes and explore nested diagrams as you zoom. Compare saved versions and restore individual changes.",
+      "logo": "https://kalin-petrov.com/images/projects/drawaspro.svg",
+      "technologies": [
+        "React",
+        "TypeScript",
+        "SVG",
+        "IndexedDB",
+        "Dagre"
+      ],
+      "github": "https://github.com/kalinpetrovbg/Draw-As-Pro"
+    },
+    {
       "name": "Weather Route",
       "stage": "Route planning",
       "availability": "Live demo available",

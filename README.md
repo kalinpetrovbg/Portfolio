@@ -1,6 +1,6 @@
 # Kalin Petrov — Portfolio
 
-A responsive professional portfolio with 11 personal projects, experience, skills and certifications. The new static site lives in `site/` and uses HTML, CSS and original inline SVG concept illustrations (not product screenshots). No framework, JavaScript, build step or runtime dependencies are required. The previous Streamlit implementation remains in the repository.
+A responsive professional portfolio with 12 personal projects, experience, skills and certifications. The new static site lives in `site/` and uses HTML, CSS and original inline SVG concept illustrations (not product screenshots). No framework, JavaScript, build step or runtime dependencies are required. The previous Streamlit implementation remains in the repository.
 
 ## Local preview
 
@@ -49,6 +49,7 @@ The main portfolio is deployed through Cloudflare Pages (project `portfolio`). P
 | Football Manager | Live web game at [pythonmanager.duckdns.org](https://pythonmanager.duckdns.org/); Android version available for testing |
 | VisitTurkey | Review Django security and persistent database before deployment |
 | KalinBet | Private event-driven iGaming engineering prototype; no public demo |
+| [DrawAsPro](https://kalinpetrovbg.github.io/Draw-As-Pro/) | Browser-based diagram editor with nested diagrams, sketch recognition and visual history. [Source code](https://github.com/kalinpetrovbg/Draw-As-Pro) |
 | [Weather Route](https://kalinpetrovbg.github.io/Weather-Route/) | Weather-aware road trip planner with arrival-time forecasts, alternative routes and a live demo; review public provider terms before scaling |
 | [AskMyPDF](https://kalinpetrovbg.github.io/Ask-My-PDF/) | Live browser edition; optional local AI models require compatible hardware. [GitHub](https://github.com/kalinpetrovbg/Ask-My-PDF) |
 
