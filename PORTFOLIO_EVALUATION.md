@@ -1,8 +1,8 @@
 # Portfolio Evaluation / Оценка на IT портфолиото
 
 **Начална оценка (baseline): 2026-12-15**  
-**Последна оценка: 2026-12-15 (R4 — четвърта оценка за деня)**  
-**Обхват:** 12 подбрани активни проекта (9 public, 3 private), Umera ERP отделно; GitHub инвентар 15 достъпни репозитория, 11 public и 4 private. Двата учебни SoftUni проекта са извън класацията, Happy Bar & Grill е изтрит според собственика (API 404), Draw-As-Pro е отделна концепция без реализация.
+**Последна оценка: 2026-12-15 (R5 — пета оценка за деня)**  
+**Обхват:** 13 подбрани активни лични проекта (11 public, 2 private), Umera ERP отделно; GitHub инвентар 15 достъпни репозитория (11 public, 4 private). Двата SoftUni проекта са private и извън класацията. DrawAsPro вече е реализиран и включен. Happy Bar & Grill остава извън класацията.
 
 Този файл е дългосрочен запис на оценките на проектите. Целта е да проследява реалния напредък, а не само текущото класиране. Началните оценки са пренесени без промяна от оценката в ChatGPT на 15.12.2026 г. След нея собственикът съобщи, че е изтрил AirFlow-ETL и Apache-Airflow; те са изключени от текущото класиране.
 
@@ -22,9 +22,11 @@
 
 **Обхват и ограничения на R4:** проверени visibility и последните commits на 15 достъпни лични репозитория. SoftUni-Python е private; SoftUni-Machine-Learning все още public, въпреки намерението да бъде скрито; React-Happy-Bar-and-Grill връща 404 и липсва в инвентара. Draw-As-Pro ([roadmap](https://github.com/kalinpetrovbg/Draw-As-Pro/blob/main/ROADMAP.md)) съдържа само план, без код — не се оценява до реализация. Weather Route [main CI и deploy](https://github.com/kalinpetrovbg/Weather-Route/actions/runs/49528276221) са успешни. HEAD на останалите активни проекти е непроменен освен записа R3 в Portfolio. Сайтът все още съдържа карти към изтритите Happy Bar & Grill и AirFlow ETL; сертификатите са локални файлове в Portfolio. Не са преизпълнени всички приложения, не е проверен native Android build или Cloudflare deployment. Оценката е за подбраното професионално портфолио, не само публичния GitHub списък; Umera ERP е отделно, оценката му е пренесена от R3.
 
+**Обхват и ограничения на R5:** проверени visibility и текущите HEAD на 13 активни проекта; MovieML използва production branch. Десет активни проекта са непроменени спрямо R4. DrawAsPro и AskMyPDF имат успешни main CI/deploy, проверени са README, избрани реализации и тестове. Portfolio source и JSON са обновени; Cloudflare deployment не е проверен независимо. Не са преизпълнени всички приложения; локалните LLM inference и OpenAI реални заявки не са проверени, профилният backend не е хостнат според наличните доказателства. Umera ERP оценката е пренесена от R4, без нов одит.
+
 ## 1. Класация по стойност за IT портфолио
 
-Скалата е 0–10. Визуалните ленти са закръглени до половин точка; числата са точните записани оценки.
+Скалата е 0–10. Визуалните ленти са закръглени до половин точка.
 
 | # | Проект | Стойност | Оценка / 10 | Δ IT |
 |---:|---|---|---:|---:|
@@ -32,20 +34,21 @@
 | 2 | MovieML | `███████████████████░` | **9.4** | 0.0 |
 | 3 | LearniKal | `██████████████████░░` | **9.2** | 0.0 |
 | 4 | Weather Route | `██████████████████░░` | **9.1** | 0.0 |
-| 5 | Kalin-Bet | `██████████████████░░` | **9.0** | 0.0 |
-| 6 | Football Manager | `█████████████████░░░` | **8.6** | 0.0 |
-| 7 | PDF-RAG-Chat | `████████████████░░░░` | **8.0** | 0.0 |
-| 8 | RandomDB | `██████████████░░░░░░` | **6.8** | 0.0 |
-| 9 | Job Hunt Scraper | `█████████████░░░░░░░` | **6.5** | 0.0 |
-| 10 | Umera-Webpage | `█████████████░░░░░░░` | **6.3** | 0.0 |
-| 11 | VisitTurkey | `███████████░░░░░░░░░` | **5.5** | 0.0 |
-| 12 | Portfolio | `██████████░░░░░░░░░░` | **5.2** | 0.0 |
+| 5 | DrawAsPro | `██████████████████░░` | **9.1** | N/A |
+| 6 | Kalin-Bet | `██████████████████░░` | **9.0** | 0.0 |
+| 7 | AskMyPDF | `██████████████████░░` | **9.0** | +1.0 |
+| 8 | Football Manager | `█████████████████░░░` | **8.6** | 0.0 |
+| 9 | RandomDB | `██████████████░░░░░░` | **6.8** | 0.0 |
+| 10 | Job Hunt Scraper | `█████████████░░░░░░░` | **6.5** | 0.0 |
+| 11 | Umera-Webpage | `█████████████░░░░░░░` | **6.3** | 0.0 |
+| 12 | VisitTurkey | `███████████░░░░░░░░░` | **5.5** | 0.0 |
+| 13 | Portfolio | `███████████░░░░░░░░░` | **5.5** | +0.3 |
 
-SoftUni Python, SoftUni ML и Happy Bar & Grill са извън текущата класация; историческите оценки са запазени. Draw-As-Pro е нов roadmap-only проект без оценка. Всички индивидуални оценки на 12-те активни проекта са непроменени спрямо R3.
+AskMyPDF е продължение на PDF-RAG-Chat, а DrawAsPro получава първа оценка. Архивите не участват в класацията.
 
 ## 2. Подробна сравнителна таблица
 
-Всички оценки са от 0 до 10. Δ е разликата спрямо предишната оценка (в точки, не в проценти). За R4 тя е спрямо R3; историческите snapshots пазят и Δ baseline.
+Δ е разликата спрямо R4 в точки. N/A означава първа оценка.
 
 | # | Проект | IT стойност | Δ IT | Стек | Δ стек | Представяне | Δ представяне |
 |---:|---|---:|---:|---:|---:|---:|---:|
@@ -53,16 +56,17 @@ SoftUni Python, SoftUni ML и Happy Bar & Grill са извън текущата
 | 2 | [MovieML](https://github.com/kalinpetrovbg/MovieML) | 9.4 | 0.0 | 9.5 | 0.0 | 9.4 | 0.0 |
 | 3 | [LearniKal](https://github.com/kalinpetrovbg/LearniKal) | 9.2 | 0.0 | 9.1 | 0.0 | 9.0 | 0.0 |
 | 4 | [Weather Route](https://github.com/kalinpetrovbg/Weather-Route) | 9.1 | 0.0 | 9.0 | 0.0 | 9.5 | 0.0 |
-| 5 | [Kalin-Bet](https://github.com/kalinpetrovbg/Kalin-Bet) | 9.0 | 0.0 | 9.6 | 0.0 | 7.5 | 0.0 |
-| 6 | [Football Manager](https://github.com/kalinpetrovbg/Football-Manager) | 8.6 | 0.0 | 8.5 | 0.0 | 9.0 | 0.0 |
-| 7 | [PDF-RAG-Chat](https://github.com/kalinpetrovbg/PDF-RAG-Chat) | 8.0 | 0.0 | 8.7 | 0.0 | 7.0 | 0.0 |
-| 8 | [RandomDB](https://github.com/kalinpetrovbg/RandomDB) | 6.8 | 0.0 | 4.0 | 0.0 | 8.0 | 0.0 |
-| 9 | [Job Hunt Scraper](https://github.com/kalinpetrovbg/job-hunt-scraper) | 6.5 | 0.0 | 7.0 | 0.0 | 8.2 | 0.0 |
-| 10 | [Umera-Webpage](https://github.com/kalinpetrovbg/Umera-Webpage) | 6.3 | 0.0 | 7.8 | 0.0 | 7.5 | 0.0 |
-| 11 | [VisitTurkey](https://github.com/kalinpetrovbg/Django-VisitTurkey) | 5.5 | 0.0 | 6.5 | 0.0 | 5.5 | 0.0 |
-| 12 | [Portfolio](https://github.com/kalinpetrovbg/Portfolio) | 5.2 | 0.0 | 5.5 | 0.0 | 9.0 | 0.0 |
+| 5 | [DrawAsPro](https://github.com/kalinpetrovbg/Draw-As-Pro) | 9.1 | N/A | 8.8 | N/A | 9.3 | N/A |
+| 6 | [Kalin-Bet](https://github.com/kalinpetrovbg/Kalin-Bet) | 9.0 | 0.0 | 9.6 | 0.0 | 7.5 | 0.0 |
+| 7 | [AskMyPDF](https://github.com/kalinpetrovbg/Ask-My-PDF) | 9.0 | +1.0 | 9.3 | +0.6 | 9.0 | +2.0 |
+| 8 | [Football Manager](https://github.com/kalinpetrovbg/Football-Manager) | 8.6 | 0.0 | 8.5 | 0.0 | 9.0 | 0.0 |
+| 9 | [RandomDB](https://github.com/kalinpetrovbg/RandomDB) | 6.8 | 0.0 | 4.0 | 0.0 | 8.0 | 0.0 |
+| 10 | [Job Hunt Scraper](https://github.com/kalinpetrovbg/job-hunt-scraper) | 6.5 | 0.0 | 7.0 | 0.0 | 8.2 | 0.0 |
+| 11 | [Umera-Webpage](https://github.com/kalinpetrovbg/Umera-Webpage) | 6.3 | 0.0 | 7.8 | 0.0 | 7.5 | 0.0 |
+| 12 | [VisitTurkey](https://github.com/kalinpetrovbg/Django-VisitTurkey) | 5.5 | 0.0 | 6.5 | 0.0 | 5.5 | 0.0 |
+| 13 | [Portfolio](https://github.com/kalinpetrovbg/Portfolio) | 5.5 | +0.3 | 5.5 | 0.0 | 9.3 | +0.3 |
 
-**Visibility:** Kalin-Bet, PDF-RAG-Chat и Umera-Webpage са private; останалите 9 активни проекта са public.
+**Visibility:** Kalin-Bet и Umera-Webpage са private; останалите 11 активни проекта са public.
 
 ### Umera ERP — отделна оценка
 
@@ -100,56 +104,65 @@ Umera ERP не е същият проект като Umera-Webpage. Основн
 - **Ограничения:** 9 E2E сценария × 2 viewport конфигурации са успешно изпълнени в CI; не е проверен Android APK/AAB build, native instrumentation или Google Play publication. Публичните услуги са без доказана SLA, няма live traffic, rest stops или гаранция за безопасно пътуване. Не е измерена реалната точност на прогнозите.
 - **Следващи подобрения:** потвърден main deployment и native Android build/device tests; паритет Python/JS; измерени latency, availability и forecast accuracy; допълнителни сценарии за прекъсвания, престой и ограничения на доставчиците.
 
-### 5. Kalin-Bet — 9.0/10
+### 5. DrawAsPro — 9.1/10 (първа оценка)
+
+- **Технологии и силни страни:** React, TypeScript, SVG, Zustand, Dagre, IndexedDB, Vite; Smart Insert, автоматичен layout, nested canvases, semantic zoom, sketch recognition, obstacle-aware routing, visual history и selective restore. Импортиране на JSON с проверка на графа и цикли, SVG/PNG/PDF/JSON export.
+- **Доказателства:** [код и README](https://github.com/kalinpetrovbg/Draw-As-Pro/tree/92e5027ba30cfe0ef590bd72b80b17210f1e3b1e), [CI и deploy success](https://github.com/kalinpetrovbg/Draw-As-Pro/actions/runs/49555324497), [live editor](https://kalinpetrovbg.github.io/Draw-As-Pro/). Тестовете покриват графови операции, layout, routing, undo/redo, импорт, вложеност, snapshots и presentation traversal.
+- **Ограничения:** няма browser E2E suite, измерен мащаб на големи графи, collaboration или пълна accessibility проверка; PDF export е растерен. Не е доказана надеждност при сложни пресичания и големи документи.
+- **Следващи подобрения:** Playwright desktop/mobile, export regression tests, performance benchmarks за големи графи, accessibility и browser compatibility.
+
+### 6. Kalin-Bet — 9.0/10
 
 - **Технологии и силни страни:** FastAPI, Streamlit, PostgreSQL, Redis, ClickHouse, Kafka, Prometheus, Grafana и Docker Compose; event-driven архитектура, OLTP/OLAP и observability.
 - **Ограничения:** Липсват автоматизирани тестове и публично демо; архитектурната диаграма се нуждае от подобрение; риск за консистентността между PostgreSQL и Kafka.
 - **Следващи подобрения:** Transactional Outbox, интеграционни тестове, подобрена диаграма и безопасна демонстрация.
 
-### 6. Football Manager — 8.6/10
+### 7. AskMyPDF (formerly PDF-RAG-Chat) — 9.0/10
+
+- **Технологии и силни страни:** оригиналният Python/Streamlit/FAISS/OpenAI RAG плюс PDF.js, Vite, Web Workers, WebGPU, WebLLM, Transformers.js, локални Fast (Qwen 2.5 0.5B) и Advanced (Qwen 3.5 4B) модели, избор на папки, page provenance, обработка на общи въпроси, контролирани fallback и timeout. Допълнителен FastAPI/SQLite профилен backend със scrypt, криптирани ключове и OpenAI Responses API; тестове за изолация на профили.
+- **Доказателства:** [текущ commit](https://github.com/kalinpetrovbg/Ask-My-PDF/commit/6415a5eb422b9e80b246560816534b7598c438f3), [CI и deploy](https://github.com/kalinpetrovbg/Ask-My-PDF/actions/runs/49556787726): 14 JS unit tests, 24 E2E изпълнения passed, 2 skipped по проект, 2 Python unittest метода passed; build и deploy successful. [Live browser edition](https://kalinpetrovbg.github.io/Ask-My-PDF/).
+- **Промяна:** IT 8.0 → 9.0 (+1.0), стек 8.7 → 9.3 (+0.6), представяне 7.0 → 9.0 (+2.0); public. Реални нови реализации, не само преименуване.
+- **Ограничения:** E2E използва mock model worker, не доказва inference или отговори; собственикът съобщи за забиване на Intel Iris Xe, Fast е олекотен, но няма повторен хардуерен тест. OpenAI account backend не е публикуван на Pages; тестовете mock-ват OpenAI. Реалната достъпност на API model IDs и качеството на RAG не са потвърдени. OCR, security review, account recovery/deletion и production deployment остават отворени.
+- **Следващи подобрения:** тестов набор реални PDF въпроси и цитати, WebGPU memory/latency/driver тестове на различни устройства, stop generation, backend deployment с HTTPS и защитено съхранение, реален API smoke test с разрешен ключ.
+
+### 8. Football Manager — 8.6/10
 
 - **Технологии и силни страни:** Python, Flask, SQLAlchemy, PostgreSQL, match simulation engine, multiplayer, tournaments, authentication, PWA, Android TWA и тестове.
 - **Ограничения:** Производствената верификация и скалирането остават отделни от наличните тестове; Android build не е равнозначен на публикуване в магазин.
 - **Следващи подобрения:** PostgreSQL интеграционни тестове, multiplayer сценарии и production smoke tests.
 
-### 7. PDF-RAG-Chat — 8.0/10
-
-- **Технологии и силни страни:** Python, Streamlit, FAISS, SentenceTransformers, OpenAI Responses API, chunking, semantic retrieval и автоматично обновяване на индекса.
-- **Ограничения:** RAG chatbot е често срещана концепция; липсват тестове, retrieval evaluation и публично демо.
-- **Следващи подобрения:** Оценка на Recall@K/MRR, grounded answers, цитиране по страници, тестове и демонстрация.
-
-### 8. RandomDB — 6.8/10
+### 9. RandomDB — 6.8/10
 
 - **Технологии и силни страни:** Изследователска концепция за randomized storage, distributed reconstruction, privacy, threat model и агентно ориентирани интерфейси.
 - **Ограничения:** Няма database engine, security proof или benchmarks. Потенциалът не е реализирана функционалност.
 - **Следващи подобрения:** Минимален прототип след проверка на изследователските хипотези; експерименти срещу установени криптографски контроли.
 
-### 9. Job Hunt Scraper — 6.5/10
+### 10. Job Hunt Scraper — 6.5/10
 
 - **Технологии и силни страни:** Python, Scrapy, JSON snapshots, JavaScript, GitHub Actions и GitHub Pages.
 - **Ограничения:** Сравнително малък проект; публикуваният snapshot не гарантира актуални обяви.
 - **Следващи подобрения:** По-добри тестове за extraction и freshness, документирана разрешена автоматизация.
 
-### 10. Umera-Webpage — 6.3/10
+### 11. Umera-Webpage — 6.3/10
 
 - **Технологии и силни страни:** React, TypeScript, Vite, Cloudflare Workers, Turnstile, Resend, rate limiting и backend тестове.
 - **Ограничения:** Оценява се само уебсайтът, не ERP системата; README е до голяма степен стандартен Vite template.
 - **Следващи подобрения:** Собствен README, архитектура, проверка на production deployment и контактната форма.
 
-### 11. VisitTurkey — 5.5/10
+### 12. VisitTurkey — 5.5/10
 
 - **Технологии и силни страни:** Django, authentication, CRUD, потребителски профили и тестове.
 - **Ограничения:** Учебен проект; не демонстрира сложността на водещите разработки.
 - **Следващи подобрения:** Обновяване на зависимости, security review, инструкции за стартиране и демо.
 
-### 12. Portfolio — 5.2/10
+### 13. Portfolio — 5.5/10
 
 - **Технологии и силни страни:** Responsive HTML/CSS, Cloudflare deployment, собствен домейн и машинночетими данни.
 - **Ограничения:** Основната му стойност е представянето на останалите проекти, не техническата сложност на самия сайт.
 - **Следващи подобрения:** Синхронизирани карти, актуални линкове, accessibility и измервания на производителността.
-- **Ново:** синхронизирани Weather Route карта, SVG лого, JSON/llms metadata и GitHub Pages линкове ([commit](https://github.com/kalinpetrovbg/Portfolio/commit/178de8660ed4b191598e28f239495c6a14a60afb)); добавена е система за исторически оценки. Оценките остават същите, тъй като сайтът все още съдържа карта за изтрития AirFlow ETL, а публикуването на актуалната версия в Cloudflare не е независимо проверено.
+- **Ново:** премахнати остарели карти, добавени DrawAsPro, AskMyPDF и KalinBet, обновени лога и линкове; 12 карти, включително Umera ERP, в JSON. IT 5.2 → 5.5, стек 5.5 непроменен, представяне 9.0 → 9.3. Cloudflare production не е проверен независимо. [Source commit](https://github.com/kalinpetrovbg/Portfolio/commit/5183477595929f84f704e3766621c2d27c915ab4).
 
-### Архив: SoftUni ML — 4.8/10 (все още public, извън активната класация)
+### Архив: SoftUni ML — 4.8/10 (private, извън активната класация)
 
 - **Технологии и силни страни:** Учебни notebooks: regression, classification, clustering, neural networks и end-to-end ML exam project.
 - **Ограничения:** Доказателство за образование, не самостоятелен инженерен продукт.
@@ -167,11 +180,6 @@ Umera ERP не е същият проект като Umera-Webpage. Основн
 - **Ограничения:** Показва развитие, но е с ниска допълнителна стойност за опитен инженер.
 - **Следващи подобрения:** Да остане архив на обучението, с кратък индекс на съдържанието.
 
-### Draw-As-Pro — нов проект, без оценка
-
-- [Roadmap](https://github.com/kalinpetrovbg/Draw-As-Pro/blob/main/ROADMAP.md): редактор на диаграми, semantic zoom, nested canvases, autosave, layout и exports са планирани.
-- Наличен е един файл ROADMAP.md, няма изпълним код или демонстрация. Проектът не влиза в активната оценка.
-
 ### Umera ERP — допълнителен анализ
 
 - **Технологии и силни страни:** Python, FastAPI, Next.js, TypeScript, PostgreSQL, ClickHouse, AI и enterprise архитектура. Най-мащабната разработка, която обединява ERP платформа, ERP модули и ERP Store.
@@ -180,16 +188,16 @@ Umera ERP не е същият проект като Umera-Webpage. Основн
 
 ## 4. Цялостна оценка на портфолиото
 
-| Критерий | Baseline | Текуща оценка | Δ спрямо baseline |
-|---|---:|---:|---:|
-| Технологично разнообразие | 9.8 | 9.8 | 0.0 |
-| Оригиналност | 9.5 | 9.5 | 0.0 |
-| Инженерна сложност | 9.4 | 9.5 | +0.1 |
-| Професионално представяне | 8.5 | 8.9 | +0.4 |
-| Завършеност на проектите | 7.5 | 8.2 | +0.7 |
-| Обща оценка | 9.0 | 9.3 | +0.3 |
+| Критерий | Baseline | R4 | R5 | Δ R4 | Δ baseline |
+|---|---:|---:|---:|---:|---:|
+| Технологично разнообразие | 9.8 | 9.8 | 9.8 | 0.0 | 0.0 |
+| Оригиналност | 9.5 | 9.5 | 9.5 | 0.0 | 0.0 |
+| Инженерна сложност | 9.4 | 9.5 | 9.6 | +0.1 | +0.2 |
+| Професионално представяне | 8.5 | 8.9 | 9.2 | +0.3 | +0.7 |
+| Завършеност на проектите | 7.5 | 8.2 | 8.4 | +0.2 | +0.9 |
+| Обща оценка | 9.0 | 9.3 | 9.4 | +0.1 | +0.4 |
 
-Общата оценка **9.3/10 (+0.1 спрямо R3; +0.3 baseline)** е качествена за подбраното портфолио, не средноаритметична. По-ясната селекция повишава представянето, а потвърденият успешен main CI/deploy на Weather Route повишава увереността в завършеността. Няма нова функционалност, която да оправдава индивидуална преоценка. Средната IT оценка на активните проекти е 7.78 срещу 7.01 за 15-те проекта в R3 (+0.77; приблизително +11.0%), ефект на промяна на обхвата, не подобрение на кода. Оставащите публични учебни и roadmap-only репозитория, както и остарелите карти на сайта, ограничават реалния ефект върху външния GitHub профил.
+Общата оценка **9.4/10 (+0.1 спрямо R4; +0.4 baseline)** е качествена, не средноаритметична. Новите инженерни реализации в DrawAsPro и AskMyPDF, успешните CI/deploy и по-подреденото публично представяне оправдават умерено повишение. Средната IT оценка на 13 активни проекта е 7.98 спрямо 7.78 в R4; разликата включва добавянето на DrawAsPro и не е чист показател за подобрение на същия набор. Липсват независими production/device тестове и измервания на качество и мащаб.
 
 ### Препоръчана подредба на Featured Projects
 
@@ -199,7 +207,9 @@ Umera ERP не е същият проект като Umera-Webpage. Основн
 4. LearniKal — AI Application & Cloud Engineering
 5. Kalin-Bet — Event-Driven Architecture & Data Engineering
 6. Weather Route — Geospatial & Cross-Platform Engineering
-7. Football Manager — Full-Stack Software Engineering
+7. DrawAsPro — Interactive Graph Editing & Frontend Engineering
+8. AskMyPDF — Local AI & Document Intelligence
+9. Football Manager — Full-Stack Software Engineering
 
 Частните проекти могат да бъдат представени чрез безопасно публично демо или описание, без публикуване на частен код. Това е препоръка, а не промяна на сайта.
 
@@ -213,6 +223,8 @@ Umera ERP не е същият проект като Umera-Webpage. Основн
 | 2026-12-15 (R3) | 15 лични репозитория + Umera ERP отделно | 9.2 | +0.1 | Android, autocomplete, functional tests, resilience, E2E suite passed; main deployment pending verification. |
 
 | 2026-12-15 (R4) | 12 подбрани проекта + Umera ERP отделно | 9.3 | +0.1 | Изключени 3 учебни проекта; Weather Route main CI/deploy success; Draw-As-Pro roadmap-only. |
+
+| 2026-12-15 (R5) | 13 активни проекта + Umera ERP отделно | 9.4 | +0.1 | DrawAsPro първа оценка; AskMyPDF public, локални модели и CI/deploy; Portfolio обновен; SoftUni private. |
 
 #### Неизменяем baseline: 2026-12-15
 
@@ -337,6 +349,32 @@ Umera ERP не е същият проект като Umera-Webpage. Основн
 
 **HEAD проверка R4:** всички 12 активни HEAD от R3 са непроменени, освен Portfolio ([c7ed03b](https://github.com/kalinpetrovbg/Portfolio/commit/c7ed03b48ec8377fae761e7c978d3f304cf4102b), запис на R3). Draw-As-Pro [cfd8c24](https://github.com/kalinpetrovbg/Draw-As-Pro/commit/cfd8c240a9826a593b38b5220213c30e8e7d6fe5). Umera ERP оценка пренесена от R3.
 
+#### Snapshot R5: 2026-12-15 (след R4)
+
+| Repository ID | IT стойност | Δ предходна IT | Δ baseline IT | Стек | Δ предходна стек | Δ baseline стек | Представяне | Δ предходна представяне | Δ baseline представяне |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| kalinpetrovbg/DiagonalDB | 9.8 | 0.0 | 0.0 | 9.8 | 0.0 | 0.0 | 9.7 | 0.0 | 0.0 |
+| kalinpetrovbg/MovieML | 9.4 | 0.0 | 0.0 | 9.5 | 0.0 | 0.0 | 9.4 | 0.0 | 0.0 |
+| kalinpetrovbg/LearniKal | 9.2 | 0.0 | 0.0 | 9.1 | 0.0 | 0.0 | 9.0 | 0.0 | 0.0 |
+| kalinpetrovbg/Weather-Route | 9.1 | 0.0 | +5.6 | 9.0 | 0.0 | +4.5 | 9.5 | 0.0 | +6.0 |
+| kalinpetrovbg/Draw-As-Pro | 9.1 | N/A | N/A | 8.8 | N/A | N/A | 9.3 | N/A | N/A |
+| kalinpetrovbg/Kalin-Bet | 9.0 | 0.0 | 0.0 | 9.6 | 0.0 | 0.0 | 7.5 | 0.0 | 0.0 |
+| kalinpetrovbg/Ask-My-PDF (formerly PDF-RAG-Chat) | 9.0 | +1.0 | +1.0 | 9.3 | +0.6 | +0.6 | 9.0 | +2.0 | +2.0 |
+| kalinpetrovbg/Football-Manager | 8.6 | 0.0 | 0.0 | 8.5 | 0.0 | 0.0 | 9.0 | 0.0 | 0.0 |
+| kalinpetrovbg/RandomDB | 6.8 | 0.0 | 0.0 | 4.0 | 0.0 | 0.0 | 8.0 | 0.0 | 0.0 |
+| kalinpetrovbg/job-hunt-scraper | 6.5 | 0.0 | 0.0 | 7.0 | 0.0 | 0.0 | 8.2 | 0.0 | 0.0 |
+| kalinpetrovbg/Umera-Webpage | 6.3 | 0.0 | 0.0 | 7.8 | 0.0 | 0.0 | 7.5 | 0.0 | 0.0 |
+| kalinpetrovbg/Django-VisitTurkey | 5.5 | 0.0 | 0.0 | 6.5 | 0.0 | 0.0 | 5.5 | 0.0 | 0.0 |
+| kalinpetrovbg/Portfolio | 5.5 | +0.3 | +0.3 | 5.5 | 0.0 | 0.0 | 9.3 | +0.3 | +0.3 |
+| kalinpetrovbg/SoftUni-Machine-Learning (private; архив) | — | — | — | — | — | — | — | — | — |
+| kalinpetrovbg/SoftUni-Python (private; архив) | — | — | — | — | — | — | — | — | — |
+| kalinpetrovbg/React-Happy-Bar-and-Grill (архив) | — | — | — | — | — | — | — | — | — |
+| umera-bg/umera (отделно; пренесена оценка) | 9.9 | 0.0 | 0.0 | 9.9 | 0.0 | 0.0 | 8.0 | 0.0 | 0.0 |
+
+**Исторически snapshot на цялостните критерии (R5):** Технологично разнообразие 9.8; Оригиналност 9.5; Инженерна сложност 9.6; Професионално представяне 9.2; Завършеност на проектите 8.4; Обща оценка 9.4.
+
+**HEAD проверка R5:** DrawAsPro 92e5027; AskMyPDF 6415a5e; Portfolio 5183477; DiagonalDB 7c24c4d; MovieML production 80de17d; LearniKal ef6f20c; Weather Route 336cfd2; Kalin-Bet 6e795b0; Football Manager 88e0882; RandomDB a1b47e6; Job Hunt Scraper 3482865; Umera-Webpage 10d4b92; VisitTurkey b0f2076. Umera ERP не е одитирана повторно.
+
 #### Регистър на подобренията
 
 | Дата | Проект | Доказателство (commit/PR/release/demo/test) | Промяна | Δ IT | Δ стек | Δ представяне | Обосновка |
@@ -349,6 +387,11 @@ Umera ERP не е същият проект като Umera-Webpage. Основн
 
 | 2026-12-15 (R4) | Portfolio scope | GitHub inventory; owner report | SoftUni извън класацията; Happy Bar & Grill 404; Draw-As-Pro без код | — | — | — | Средна IT стойност на подбраните проекти 7.01 → 7.78; не е кодов напредък. |
 | 2026-12-15 (R4) | Weather Route | [Main CI/deploy success](https://github.com/kalinpetrovbg/Weather-Route/actions/runs/49528276221) | Потвърдени verify и deploy | 0.0 | 0.0 | 0.0 | Допълнително доказателство за завършеност, без промяна на кода. |
+
+| 2026-12-15 (R5) | DrawAsPro | [CI/deploy](https://github.com/kalinpetrovbg/Draw-As-Pro/actions/runs/49555324497) | Реализация на редактор v0.2 | N/A | N/A | N/A | Първа оценка 9.1 / 8.8 / 9.3. |
+| 2026-12-15 (R5) | AskMyPDF | [CI/deploy](https://github.com/kalinpetrovbg/Ask-My-PDF/actions/runs/49556787726) | Public, локални LLM, профилен backend, PDF/folder extraction и тестове | +1.0 | +0.6 | +2.0 | Реализирани функции и успешен CI; live model inference и backend не са потвърдени. |
+| 2026-12-15 (R5) | Portfolio | [commit](https://github.com/kalinpetrovbg/Portfolio/commit/5183477595929f84f704e3766621c2d27c915ab4) | Актуализирани карти, метаданни и лога | +0.3 | 0.0 | +0.3 | Подобрена поддръжка и представяне, без независима проверка на Cloudflare. |
+| 2026-12-15 (R5) | Scope | GitHub inventory | И двата SoftUni архива private | — | — | — | По-чист публичен профил. |
 
 #### Правила за бъдеща оценка
 
