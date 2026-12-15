@@ -126,18 +126,21 @@
     {
       "name": "AskMyPDF",
       "stage": "AI application",
-      "availability": "Browser edition in development",
-      "description": "A PDF question-answering application using retrieval-augmented generation, semantic search, vector indexing and source-grounded AI responses.",
-      "logo": "https://kalin-petrov.com/images/projects/askmypdf.svg",
+      "availability": "Live browser edition",
+      "description": "A PDF question-answering application with local document extraction, semantic search and optional on-device AI answers, with page-level sources.",
+      "logo": "https://kalin-petrov.com/images/projects/askmypdf.svg?v=2",
       "technologies": [
         "Python",
         "Streamlit",
+        "JavaScript",
+        "PDF.js",
         "FAISS",
-        "SentenceTransformers",
-        "OpenAI"
+        "Transformers.js",
+        "WebLLM",
+        "WebGPU"
       ],
       "visibility": "public",
-      "url": "https://github.com/kalinpetrovbg/Ask-My-PDF",
+      "url": "https://kalinpetrovbg.github.io/Ask-My-PDF/",
       "github": "https://github.com/kalinpetrovbg/Ask-My-PDF"
     }
   ],

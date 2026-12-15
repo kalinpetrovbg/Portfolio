@@ -37,7 +37,7 @@
 - [VisitTurkey](https://github.com/kalinpetrovbg/Django-VisitTurkey): Web application; Hosted application planned.
 - KalinBet: An event-driven iGaming platform prototype combining transactional game services, wallet accounting, streaming analytics and system observability. Built with Python, FastAPI, PostgreSQL, Redis, Kafka, ClickHouse, Streamlit, Docker, Prometheus, Grafana. Private repository; no public demo.
 - [RandomDB](https://github.com/kalinpetrovbg/RandomDB): Research concept; Concept demo planned.
-- [AskMyPDF](https://github.com/kalinpetrovbg/Ask-My-PDF): A PDF question-answering application using retrieval-augmented generation, semantic search, vector indexing and source-grounded AI responses. Built with Python, Streamlit, FAISS, SentenceTransformers and OpenAI. Browser edition in development.
+- [AskMyPDF](https://kalinpetrovbg.github.io/Ask-My-PDF/): A PDF question-answering application with local document extraction, semantic search and optional on-device AI answers, with page-level sources. Built with Python, Streamlit, JavaScript, PDF.js, FAISS, Transformers.js, WebLLM and WebGPU. [GitHub](https://github.com/kalinpetrovbg/Ask-My-PDF).
 
 ## Credentials
 - [Python Web Developer](https://kalin-petrov.com/certificates/python-diploma.jpg) — Software University (SoftUni).
