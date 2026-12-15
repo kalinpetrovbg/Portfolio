@@ -97,11 +97,24 @@
       "logo": "https://kalin-petrov.com/images/projects/visitturkey-logo.png"
     },
     {
-      "name": "Happy Bar & Grill",
-      "stage": "Front-end project",
-      "availability": "Hosted demo planned",
-      "url": "https://github.com/kalinpetrovbg/React-Happy-Bar-and-Grill",
-      "logo": "https://kalin-petrov.com/images/projects/happy-bar-grill-logo.png"
+      "name": "KalinBet",
+      "stage": "Engineering prototype",
+      "availability": "Private repository · no public demo",
+      "description": "An event-driven iGaming platform prototype combining transactional game services, wallet accounting, streaming analytics and system observability.",
+      "logo": "https://kalin-petrov.com/images/projects/kalinbet.svg",
+      "technologies": [
+        "Python",
+        "FastAPI",
+        "PostgreSQL",
+        "Redis",
+        "Kafka",
+        "ClickHouse",
+        "Streamlit",
+        "Docker",
+        "Prometheus",
+        "Grafana"
+      ],
+      "visibility": "private"
     },
     {
       "name": "RandomDB",
@@ -111,11 +124,19 @@
       "logo": "https://kalin-petrov.com/images/projects/randomdb-logo.webp"
     },
     {
-      "name": "AirFlow ETL",
-      "stage": "Data engineering",
-      "availability": "Workflow demo planned",
-      "url": "https://github.com/kalinpetrovbg/AirFlow-ETL",
-      "logo": "https://kalin-petrov.com/images/projects/airflow-etl-logo.png"
+      "name": "PDF-RAG-Chat",
+      "stage": "AI application",
+      "availability": "Private repository · no public demo",
+      "description": "A retrieval-augmented generation application for asking questions about PDF documents, with semantic search, vector indexing and context-based AI responses.",
+      "logo": "https://kalin-petrov.com/images/projects/pdf-rag-chat.svg",
+      "technologies": [
+        "Python",
+        "Streamlit",
+        "FAISS",
+        "SentenceTransformers",
+        "OpenAI"
+      ],
+      "visibility": "private"
     }
   ],
   "certifications": [

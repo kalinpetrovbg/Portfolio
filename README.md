@@ -32,7 +32,7 @@ After deployment, the Cloudflare dashboard provides a public URL. A purchased do
 
 ## Updating projects
 
-Edit the project cards in `site/index.html`. The current portfolio includes public personal projects and the Umera AI-first ERP platform, linked through its public product website. SoftUni coursework is represented by the two original certificates, not project cards. Private repositories are intentionally not exposed. The footer links to this portfolio source. Research-stage projects are labeled accordingly.
+Edit the project cards in `site/index.html`. The current portfolio includes public personal projects, selected private engineering projects and the Umera AI-first ERP platform, linked through its public product website. SoftUni coursework is represented by the two original certificates, not project cards. Private projects are described without exposing source code or linking to inaccessible repositories. The footer links to this portfolio source. Research-stage projects are labeled accordingly.
 
 ## Deployment roadmap
 
@@ -48,9 +48,9 @@ The main portfolio is deployed through Cloudflare Pages (project `portfolio`). P
 | Job Hunt Scraper | Review source terms and create a safe demo |
 | Football Manager | Live web game at [pythonmanager.duckdns.org](https://pythonmanager.duckdns.org/); Android version available for testing |
 | VisitTurkey | Review Django security and persistent database before deployment |
-| Happy Bar & Grill | Static frontend build and Cloudflare Pages |
+| KalinBet | Private event-driven iGaming engineering prototype; no public demo |
 | [Weather Route](https://kalinpetrovbg.github.io/Weather-Route/) | Weather-aware road trip planner with arrival-time forecasts, alternative routes and a live demo; review public provider terms before scaling |
-| AirFlow ETL | Read-only workflow demo, no public Airflow admin |
+| PDF-RAG-Chat | Private document retrieval and AI application; no public demo |
 
 Hosting accounts, credentials, DNS and live endpoints must be verified before changing any availability labels. Free-tier limits and pricing may change. CV, LinkedIn and AWS verification links are intentionally not invented.
 
@@ -58,7 +58,7 @@ Machine-readable resources: `site/portfolio.json`, `site/llms.txt`, `site/sitema
 
 ### Project link policy
 
-Featured order: LearniKal, DiagonalDB, Umera, Football Manager. When a project has a confirmed public deployment, both its artwork and title must link to that deployment, as must its primary `url` in `portfolio.json` and its entry in `llms.txt`. Keep GitHub as a separate source link when available; use the repository as the primary link until a public deployment is confirmed. Keep the visual and machine-readable project order synchronized.
+Featured order: LearniKal, DiagonalDB, Umera, Football Manager. When a project has a confirmed public deployment, both its artwork and title must link to that deployment, as must its primary `url` in `portfolio.json` and its entry in `llms.txt`. Keep GitHub as a separate source link when available; use the repository as the primary link until a public deployment is confirmed, if it is public. Private projects without a public deployment use non-linked artwork and title. Keep the visual and machine-readable project order synchronized.
 
 ### Professional profile sources
 
