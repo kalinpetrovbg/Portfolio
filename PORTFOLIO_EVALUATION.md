@@ -1,7 +1,7 @@
 # Portfolio Evaluation / Оценка на IT портфолиото
 
 **Начална оценка (baseline): 2026-12-15**  
-**Последна оценка: 2026-12-15**  
+**Последна оценка: 2026-12-15 (R2 — втора оценка за деня)**  
 **Обхват:** 15 репозитория в личния GitHub профил; Umera ERP е отделна оценка (организация `umera-bg`).
 
 Този файл е дългосрочен запис на оценките на проектите. Целта е да проследява реалния напредък, а не само текущото класиране. Началните оценки са пренесени без промяна от оценката в ChatGPT на 15.12.2026 г. След нея собственикът съобщи, че е изтрил AirFlow-ETL и Apache-Airflow; те са изключени от текущото класиране.
@@ -16,49 +16,51 @@
 
 **Ограничения на baseline:** статичен преглед на репозитории, README, структура и избрани части от кода; не са стартирани всички тестове, не са проверени функционално всички live приложения. Част от репозиториите са частни; техният код не е достъпен за всеки работодател. Този файл не съдържа секрети, конфигурационни стойности или копия на частен код.
 
+**Обхват и ограничения на R2:** потвърдени 15 лични репозитория и прегледан HEAD на всички тях плюс Umera ERP. Weather Route е продължение на Weather Forecast; старият идентификатор остава в историческия baseline. Проверени са избрани файлове, актуален workflow и резултатите от CI. Не са стартирани самостоятелно всички тестове или браузърни сценарии; не е проверен Cloudflare production deployment. Сайтът все още показва изтрития AirFlow ETL в изходния код, въпреки че не е в актуалния GitHub инвентар.
+
 ## 1. Класация по стойност за IT портфолио
 
 Скалата е 0–10. Визуалните ленти са закръглени до половин точка; числата са точните записани оценки.
 
-| # | Проект | Стойност | Оценка / 10 |
-|---:|---|---|---:|
-| 1 | DiagonalDB | `████████████████████` | **9.8** |
-| 2 | MovieML | `███████████████████░` | **9.4** |
-| 3 | LearniKal | `██████████████████░░` | **9.2** |
-| 4 | Kalin-Bet | `██████████████████░░` | **9.0** |
-| 5 | Football Manager | `█████████████████░░░` | **8.6** |
-| 6 | PDF-RAG-Chat | `████████████████░░░░` | **8.0** |
-| 7 | RandomDB | `██████████████░░░░░░` | **6.8** |
-| 8 | Job Hunt Scraper | `█████████████░░░░░░░` | **6.5** |
-| 9 | Umera-Webpage | `█████████████░░░░░░░` | **6.3** |
-| 10 | VisitTurkey | `███████████░░░░░░░░░` | **5.5** |
-| 11 | Portfolio | `██████████░░░░░░░░░░` | **5.2** |
-| 12 | SoftUni ML | `██████████░░░░░░░░░░` | **4.8** |
-| 13 | Happy Bar & Grill | `████████░░░░░░░░░░░░` | **4.0** |
-| 14 | Weather Forecast | `███████░░░░░░░░░░░░░` | **3.5** |
-| 15 | SoftUni Python | `██████░░░░░░░░░░░░░░` | **3.0** |
+| # | Проект | Стойност | Оценка / 10 | Δ IT |
+|---:|---|---|---:|---:|
+| 1 | DiagonalDB | `████████████████████` | **9.8** | 0.0 |
+| 2 | MovieML | `███████████████████░` | **9.4** | 0.0 |
+| 3 | LearniKal | `██████████████████░░` | **9.2** | 0.0 |
+| 4 | Kalin-Bet | `██████████████████░░` | **9.0** | 0.0 |
+| 5 | Football Manager | `█████████████████░░░` | **8.6** | 0.0 |
+| 6 | PDF-RAG-Chat | `████████████████░░░░` | **8.0** | 0.0 |
+| 7 | Weather Route | `████████████████░░░░` | **7.8** | +4.3 |
+| 8 | RandomDB | `██████████████░░░░░░` | **6.8** | 0.0 |
+| 9 | Job Hunt Scraper | `█████████████░░░░░░░` | **6.5** | 0.0 |
+| 10 | Umera-Webpage | `█████████████░░░░░░░` | **6.3** | 0.0 |
+| 11 | VisitTurkey | `███████████░░░░░░░░░` | **5.5** | 0.0 |
+| 12 | Portfolio | `██████████░░░░░░░░░░` | **5.2** | 0.0 |
+| 13 | SoftUni ML | `██████████░░░░░░░░░░` | **4.8** | 0.0 |
+| 14 | Happy Bar & Grill | `████████░░░░░░░░░░░░` | **4.0** | 0.0 |
+| 15 | SoftUni Python | `██████░░░░░░░░░░░░░░` | **3.0** | 0.0 |
 
 ## 2. Подробна сравнителна таблица
 
-Всички оценки са от 0 до 10. Δ е разликата спрямо предишната оценка (в точки, не в проценти). При baseline няма предходна оценка.
+Всички оценки са от 0 до 10. Δ е разликата спрямо предишната оценка (в точки, не в проценти). За R2 тя съвпада с Δ baseline.
 
 | # | Проект | IT стойност | Δ IT | Стек | Δ стек | Представяне | Δ представяне |
 |---:|---|---:|---:|---:|---:|---:|---:|
-| 1 | [DiagonalDB](https://github.com/kalinpetrovbg/DiagonalDB) | 9.8 | — | 9.8 | — | 9.7 | — |
-| 2 | [MovieML](https://github.com/kalinpetrovbg/MovieML) | 9.4 | — | 9.5 | — | 9.4 | — |
-| 3 | [LearniKal](https://github.com/kalinpetrovbg/LearniKal) | 9.2 | — | 9.1 | — | 9.0 | — |
-| 4 | [Kalin-Bet](https://github.com/kalinpetrovbg/Kalin-Bet) | 9.0 | — | 9.6 | — | 7.5 | — |
-| 5 | [Football Manager](https://github.com/kalinpetrovbg/Football-Manager) | 8.6 | — | 8.5 | — | 9.0 | — |
-| 6 | [PDF-RAG-Chat](https://github.com/kalinpetrovbg/PDF-RAG-Chat) | 8.0 | — | 8.7 | — | 7.0 | — |
-| 7 | [RandomDB](https://github.com/kalinpetrovbg/RandomDB) | 6.8 | — | 4.0 | — | 8.0 | — |
-| 8 | [Job Hunt Scraper](https://github.com/kalinpetrovbg/job-hunt-scraper) | 6.5 | — | 7.0 | — | 8.2 | — |
-| 9 | [Umera-Webpage](https://github.com/kalinpetrovbg/Umera-Webpage) | 6.3 | — | 7.8 | — | 7.5 | — |
-| 10 | [VisitTurkey](https://github.com/kalinpetrovbg/Django-VisitTurkey) | 5.5 | — | 6.5 | — | 5.5 | — |
-| 11 | [Portfolio](https://github.com/kalinpetrovbg/Portfolio) | 5.2 | — | 5.5 | — | 9.0 | — |
-| 12 | [SoftUni ML](https://github.com/kalinpetrovbg/SoftUni-Machine-Learning) | 4.8 | — | 6.8 | — | 5.5 | — |
-| 13 | [Happy Bar & Grill](https://github.com/kalinpetrovbg/React-Happy-Bar-and-Grill) | 4.0 | — | 5.5 | — | 4.0 | — |
-| 14 | [Weather Forecast](https://github.com/kalinpetrovbg/weather-forecast) | 3.5 | — | 4.5 | — | 3.5 | — |
-| 15 | [SoftUni Python](https://github.com/kalinpetrovbg/SoftUni-Python) | 3.0 | — | 4.5 | — | 4.0 | — |
+| 1 | [DiagonalDB](https://github.com/kalinpetrovbg/DiagonalDB) | 9.8 | 0.0 | 9.8 | 0.0 | 9.7 | 0.0 |
+| 2 | [MovieML](https://github.com/kalinpetrovbg/MovieML) | 9.4 | 0.0 | 9.5 | 0.0 | 9.4 | 0.0 |
+| 3 | [LearniKal](https://github.com/kalinpetrovbg/LearniKal) | 9.2 | 0.0 | 9.1 | 0.0 | 9.0 | 0.0 |
+| 4 | [Kalin-Bet](https://github.com/kalinpetrovbg/Kalin-Bet) | 9.0 | 0.0 | 9.6 | 0.0 | 7.5 | 0.0 |
+| 5 | [Football Manager](https://github.com/kalinpetrovbg/Football-Manager) | 8.6 | 0.0 | 8.5 | 0.0 | 9.0 | 0.0 |
+| 6 | [PDF-RAG-Chat](https://github.com/kalinpetrovbg/PDF-RAG-Chat) | 8.0 | 0.0 | 8.7 | 0.0 | 7.0 | 0.0 |
+| 7 | [Weather Route](https://github.com/kalinpetrovbg/Weather-Route) | 7.8 | +4.3 | 7.8 | +3.3 | 9.0 | +5.5 |
+| 8 | [RandomDB](https://github.com/kalinpetrovbg/RandomDB) | 6.8 | 0.0 | 4.0 | 0.0 | 8.0 | 0.0 |
+| 9 | [Job Hunt Scraper](https://github.com/kalinpetrovbg/job-hunt-scraper) | 6.5 | 0.0 | 7.0 | 0.0 | 8.2 | 0.0 |
+| 10 | [Umera-Webpage](https://github.com/kalinpetrovbg/Umera-Webpage) | 6.3 | 0.0 | 7.8 | 0.0 | 7.5 | 0.0 |
+| 11 | [VisitTurkey](https://github.com/kalinpetrovbg/Django-VisitTurkey) | 5.5 | 0.0 | 6.5 | 0.0 | 5.5 | 0.0 |
+| 12 | [Portfolio](https://github.com/kalinpetrovbg/Portfolio) | 5.2 | 0.0 | 5.5 | 0.0 | 9.0 | 0.0 |
+| 13 | [SoftUni ML](https://github.com/kalinpetrovbg/SoftUni-Machine-Learning) | 4.8 | 0.0 | 6.8 | 0.0 | 5.5 | 0.0 |
+| 14 | [Happy Bar & Grill](https://github.com/kalinpetrovbg/React-Happy-Bar-and-Grill) | 4.0 | 0.0 | 5.5 | 0.0 | 4.0 | 0.0 |
+| 15 | [SoftUni Python](https://github.com/kalinpetrovbg/SoftUni-Python) | 3.0 | 0.0 | 4.5 | 0.0 | 4.0 | 0.0 |
 
 ### Umera ERP — отделна оценка
 
@@ -106,53 +108,56 @@ Umera ERP не е същият проект като Umera-Webpage. Основн
 - **Ограничения:** RAG chatbot е често срещана концепция; липсват тестове, retrieval evaluation и публично демо.
 - **Следващи подобрения:** Оценка на Recall@K/MRR, grounded answers, цитиране по страници, тестове и демонстрация.
 
-### 7. RandomDB — 6.8/10
+### 7. Weather Route — 7.8/10
+
+- **Технологии и силни страни:** Python, Streamlit, JavaScript, OSRM, Open-Meteo, OpenStreetMap; геокодиране, маршрутни алтернативи, до две междинни спирки, семплиране по време за пътуване, прогноза при очакван час на преминаване, локални часови зони, сравнение при по-късно тръгване, кеширане, двуезичен интерфейс и споделяне на маршрут.
+- **Доказателства:** [нови функции](https://github.com/kalinpetrovbg/Weather-Route/commit/256b13e8ca7b2677eadef06774350ee29024f9d8), [backend](https://github.com/kalinpetrovbg/Weather-Route/blob/f06e6c2fb9eaee22219a023259b7e0782cc6bb13/backend.py), [unit tests](https://github.com/kalinpetrovbg/Weather-Route/blob/f06e6c2fb9eaee22219a023259b7e0782cc6bb13/test_weather.py), [CI и Pages deploy — success](https://github.com/kalinpetrovbg/Weather-Route/actions/runs/49516527518), [README с screenshots/GIF](https://github.com/kalinpetrovbg/Weather-Route/blob/f06e6c2fb9eaee22219a023259b7e0782cc6bb13/README.md), [публична демонстрация](https://kalinpetrovbg.github.io/Weather-Route/). Старият проблем с температурите е адресиран чрез изрично използване на Celsius в Python API клиента.
+- **Промяна:** 3.5 → 7.8 IT (+4.3); 4.5 → 7.8 стек (+3.3); 3.5 → 9.0 представяне (+5.5). Място 14 → 7. Това е преименуваният и разширен Weather Forecast (историята на Git съдържа старите commits), не нов независим проект.
+- **Ограничения:** без live traffic и времена за престой, прогнозата е семплирана и не гарантира безопасен маршрут; зависимост от външни публични услуги и техните лимити. Python тестовете са изпълнени в CI; JavaScript проверките са синтактични, не функционални тестове за паритет с Python. Няма независимо проведен browser E2E тест при настоящия преглед.
+- **Следващи подобрения:** JavaScript unit/E2E тестове, паритет между двата адаптера, тестове за часови зони и DST, graceful degradation, метрики, проверка на условията на доставчиците преди комерсиално използване.
+
+### 8. RandomDB — 6.8/10
 
 - **Технологии и силни страни:** Изследователска концепция за randomized storage, distributed reconstruction, privacy, threat model и агентно ориентирани интерфейси.
 - **Ограничения:** Няма database engine, security proof или benchmarks. Потенциалът не е реализирана функционалност.
 - **Следващи подобрения:** Минимален прототип след проверка на изследователските хипотези; експерименти срещу установени криптографски контроли.
 
-### 8. Job Hunt Scraper — 6.5/10
+### 9. Job Hunt Scraper — 6.5/10
 
 - **Технологии и силни страни:** Python, Scrapy, JSON snapshots, JavaScript, GitHub Actions и GitHub Pages.
 - **Ограничения:** Сравнително малък проект; публикуваният snapshot не гарантира актуални обяви.
 - **Следващи подобрения:** По-добри тестове за extraction и freshness, документирана разрешена автоматизация.
 
-### 9. Umera-Webpage — 6.3/10
+### 10. Umera-Webpage — 6.3/10
 
 - **Технологии и силни страни:** React, TypeScript, Vite, Cloudflare Workers, Turnstile, Resend, rate limiting и backend тестове.
 - **Ограничения:** Оценява се само уебсайтът, не ERP системата; README е до голяма степен стандартен Vite template.
 - **Следващи подобрения:** Собствен README, архитектура, проверка на production deployment и контактната форма.
 
-### 10. VisitTurkey — 5.5/10
+### 11. VisitTurkey — 5.5/10
 
 - **Технологии и силни страни:** Django, authentication, CRUD, потребителски профили и тестове.
 - **Ограничения:** Учебен проект; не демонстрира сложността на водещите разработки.
 - **Следващи подобрения:** Обновяване на зависимости, security review, инструкции за стартиране и демо.
 
-### 11. Portfolio — 5.2/10
+### 12. Portfolio — 5.2/10
 
 - **Технологии и силни страни:** Responsive HTML/CSS, Cloudflare deployment, собствен домейн и машинночетими данни.
 - **Ограничения:** Основната му стойност е представянето на останалите проекти, не техническата сложност на самия сайт.
 - **Следващи подобрения:** Синхронизирани карти, актуални линкове, accessibility и измервания на производителността.
+- **Ново:** синхронизирани Weather Route карта, SVG лого, JSON/llms metadata и GitHub Pages линкове ([commit](https://github.com/kalinpetrovbg/Portfolio/commit/178de8660ed4b191598e28f239495c6a14a60afb)); добавена е система за исторически оценки. Оценките остават същите, тъй като сайтът все още съдържа карта за изтрития AirFlow ETL, а публикуването на актуалната версия в Cloudflare не е независимо проверено.
 
-### 12. SoftUni ML — 4.8/10
+### 13. SoftUni ML — 4.8/10
 
 - **Технологии и силни страни:** Учебни notebooks: regression, classification, clustering, neural networks и end-to-end ML exam project.
 - **Ограничения:** Доказателство за образование, не самостоятелен инженерен продукт.
 - **Следващи подобрения:** Ясни резултати и възпроизводимост на най-силния учебен проект.
 
-### 13. Happy Bar & Grill — 4.0/10
+### 14. Happy Bar & Grill — 4.0/10
 
 - **Технологии и силни страни:** React и JavaScript frontend.
 - **Ограничения:** Стандартен frontend проект, остаряла конфигурация и липсващ README.
 - **Следващи подобрения:** Модернизиране на tooling, README, тестове и статично демо при нужда.
-
-### 14. Weather Forecast — 3.5/10
-
-- **Технологии и силни страни:** Python, Streamlit, OpenWeatherMap API.
-- **Ограничения:** Грешка при преобразуването на температурите (Kelvin се дели на 10 вместо коректна конверсия); ограничена функционалност.
-- **Следващи подобрения:** Коректни Celsius единици, timeout/error handling, тестове и README.
 
 ### 15. SoftUni Python — 3.0/10
 
@@ -173,11 +178,11 @@ Umera ERP не е същият проект като Umera-Webpage. Основн
 | Технологично разнообразие | 9.8 | 9.8 | 0.0 |
 | Оригиналност | 9.5 | 9.5 | 0.0 |
 | Инженерна сложност | 9.4 | 9.4 | 0.0 |
-| Професионално представяне | 8.5 | 8.5 | 0.0 |
-| Завършеност на проектите | 7.5 | 7.5 | 0.0 |
-| Обща оценка | 9.0 | 9.0 | 0.0 |
+| Професионално представяне | 8.5 | 8.6 | +0.1 |
+| Завършеност на проектите | 7.5 | 7.8 | +0.3 |
+| Обща оценка | 9.0 | 9.1 | +0.1 |
 
-Общата оценка **9.0/10** е първоначалната качествена оценка на портфолиото, включително Umera ERP в контекста на представянето, а не средноаритметична стойност на всички репозитории. Тя е запазена след изтриването на двата слаби репозитория; не е извършено ново оценяване само заради изтриването им.
+Общата оценка **9.1/10 (+0.1)** е качествена, не средноаритметична. Най-съществено се повишава завършеността (+0.3) поради Weather Route — реализирана функционалност с успешен CI/deploy и документация. Професионалното представяне се повишава с 0.1 заради новата демонстрация, снимките, документацията и обновената карта. Останалите цялостни критерии са непроменени; Umera ERP остава отделна оценка. Всички индивидуални оценки извън Weather Route са запазени: няма установен нов кодов напредък, достатъчен за промяна след baseline.
 
 ### Препоръчана подредба на Featured Projects
 
@@ -195,6 +200,7 @@ Umera ERP не е същият проект като Umera-Webpage. Основн
 | Дата | Обхват | Обща оценка | Δ обща спрямо предходна | Промени |
 |---|---|---:|---:|---|
 | 2026-12-15 | 15 лични репозитория + Umera ERP отделно | 9.0 | — | Начална оценка; AirFlow-ETL (1.0/2.0/1.0) и Apache-Airflow (0.0/0.0/0.0) са изключени след съобщеното им изтриване. |
+| 2026-12-15 (R2) | 15 лични репозитория + Umera ERP отделно | 9.1 | +0.1 | Weather Forecast → Weather Route; IT +4.3, стек +3.3, представяне +5.5; успешен CI и GitHub Pages deployment. |
 
 #### Неизменяем baseline: 2026-12-15
 
@@ -221,11 +227,60 @@ Umera ERP не е същият проект като Umera-Webpage. Основн
 
 **Исторически snapshot на цялостните критерии (2026-12-15):** Технологично разнообразие 9.8; Оригиналност 9.5; Инженерна сложност 9.4; Професионално представяне 8.5; Завършеност на проектите 7.5; Обща оценка 9.0.
 
+#### Snapshot R2: 2026-12-15 (след baseline)
+
+| Repository ID | IT стойност | Δ предходна IT | Δ baseline IT | Стек | Δ предходна стек | Δ baseline стек | Представяне | Δ предходна представяне | Δ baseline представяне |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| kalinpetrovbg/DiagonalDB | 9.8 | 0.0 | 0.0 | 9.8 | 0.0 | 0.0 | 9.7 | 0.0 | 0.0 |
+| kalinpetrovbg/MovieML | 9.4 | 0.0 | 0.0 | 9.5 | 0.0 | 0.0 | 9.4 | 0.0 | 0.0 |
+| kalinpetrovbg/LearniKal | 9.2 | 0.0 | 0.0 | 9.1 | 0.0 | 0.0 | 9.0 | 0.0 | 0.0 |
+| kalinpetrovbg/Kalin-Bet | 9.0 | 0.0 | 0.0 | 9.6 | 0.0 | 0.0 | 7.5 | 0.0 | 0.0 |
+| kalinpetrovbg/Football-Manager | 8.6 | 0.0 | 0.0 | 8.5 | 0.0 | 0.0 | 9.0 | 0.0 | 0.0 |
+| kalinpetrovbg/PDF-RAG-Chat | 8.0 | 0.0 | 0.0 | 8.7 | 0.0 | 0.0 | 7.0 | 0.0 | 0.0 |
+| kalinpetrovbg/Weather-Route (formerly weather-forecast) | 7.8 | +4.3 | +4.3 | 7.8 | +3.3 | +3.3 | 9.0 | +5.5 | +5.5 |
+| kalinpetrovbg/RandomDB | 6.8 | 0.0 | 0.0 | 4.0 | 0.0 | 0.0 | 8.0 | 0.0 | 0.0 |
+| kalinpetrovbg/job-hunt-scraper | 6.5 | 0.0 | 0.0 | 7.0 | 0.0 | 0.0 | 8.2 | 0.0 | 0.0 |
+| kalinpetrovbg/Umera-Webpage | 6.3 | 0.0 | 0.0 | 7.8 | 0.0 | 0.0 | 7.5 | 0.0 | 0.0 |
+| kalinpetrovbg/Django-VisitTurkey | 5.5 | 0.0 | 0.0 | 6.5 | 0.0 | 0.0 | 5.5 | 0.0 | 0.0 |
+| kalinpetrovbg/Portfolio | 5.2 | 0.0 | 0.0 | 5.5 | 0.0 | 0.0 | 9.0 | 0.0 | 0.0 |
+| kalinpetrovbg/SoftUni-Machine-Learning | 4.8 | 0.0 | 0.0 | 6.8 | 0.0 | 0.0 | 5.5 | 0.0 | 0.0 |
+| kalinpetrovbg/React-Happy-Bar-and-Grill | 4.0 | 0.0 | 0.0 | 5.5 | 0.0 | 0.0 | 4.0 | 0.0 | 0.0 |
+| kalinpetrovbg/SoftUni-Python | 3.0 | 0.0 | 0.0 | 4.5 | 0.0 | 0.0 | 4.0 | 0.0 | 0.0 |
+| umera-bg/umera (отделно) | 9.9 | 0.0 | 0.0 | 9.9 | 0.0 | 0.0 | 8.0 | 0.0 | 0.0 |
+
+**Исторически snapshot на цялостните критерии (R2):** Технологично разнообразие 9.8; Оригиналност 9.5; Инженерна сложност 9.4; Професионално представяне 8.6; Завършеност на проектите 7.8; Обща оценка 9.1.
+
+<details>
+<summary>Проверени HEAD commits за R2 (преди записването на оценката)</summary>
+
+| Repository | HEAD |
+|---|---|
+| DiagonalDB | [`7c24c4d`](https://github.com/kalinpetrovbg/DiagonalDB/commit/7c24c4d3403b47b17df8c902e16f1acadf694b9b) |
+| MovieML | [`80de17d`](https://github.com/kalinpetrovbg/MovieML/commit/80de17dbbedb446fdb896bcffc35eb4fe73280f9) |
+| LearniKal | [`ef6f20c`](https://github.com/kalinpetrovbg/LearniKal/commit/ef6f20cd7331f4f10e202005ce4143392297ac8b) |
+| Kalin-Bet | [`6e795b0`](https://github.com/kalinpetrovbg/Kalin-Bet/commit/6e795b07568621c2a57dd704d1198a860361fbd3) |
+| Football-Manager | [`88e0882`](https://github.com/kalinpetrovbg/Football-Manager/commit/88e0882f09a90ae4eda44d1f0fceb08e031823a7) |
+| PDF-RAG-Chat | [`b44bfde`](https://github.com/kalinpetrovbg/PDF-RAG-Chat/commit/b44bfded760dd0d8a08989b4f1fd2d367f8e2b78) |
+| Weather-Route | [`f06e6c2`](https://github.com/kalinpetrovbg/Weather-Route/commit/f06e6c2fb9eaee22219a023259b7e0782cc6bb13) |
+| RandomDB | [`a1b47e6`](https://github.com/kalinpetrovbg/RandomDB/commit/a1b47e6f0279b65b18d5ffbe31c48cb9b5b15f38) |
+| job-hunt-scraper | [`3482865`](https://github.com/kalinpetrovbg/job-hunt-scraper/commit/3482865969f26e0f7a5a970957c3cbf3346a8e5a) |
+| Umera-Webpage | [`10d4b92`](https://github.com/kalinpetrovbg/Umera-Webpage/commit/10d4b92801d7b341657fcee2252638fd3f28494f) |
+| Django-VisitTurkey | [`b0f2076`](https://github.com/kalinpetrovbg/Django-VisitTurkey/commit/b0f2076d91f41e07336ebd6e79193fb21bcf654b) |
+| Portfolio | [`178de86`](https://github.com/kalinpetrovbg/Portfolio/commit/178de8660ed4b191598e28f239495c6a14a60afb) |
+| SoftUni-Machine-Learning | [`7b9ffbe`](https://github.com/kalinpetrovbg/SoftUni-Machine-Learning/commit/7b9ffbeb5ab0599e26c1ac02ade1c55b6bcd143d) |
+| React-Happy-Bar-and-Grill | [`8176451`](https://github.com/kalinpetrovbg/React-Happy-Bar-and-Grill/commit/8176451a22167b58590fa78e05c47d9a5ae43d2d) |
+| SoftUni-Python | [`8492503`](https://github.com/kalinpetrovbg/SoftUni-Python/commit/8492503fb64058f49c5fccd0026994aededb2dbb) |
+| umera-bg/umera | [`0ef4283`](https://github.com/umera-bg/umera/commit/0ef4283e9022657ecef232b3ff4733db2697652e) |
+
+</details>
+
 #### Регистър на подобренията
 
 | Дата | Проект | Доказателство (commit/PR/release/demo/test) | Промяна | Δ IT | Δ стек | Δ представяне | Обосновка |
 |---|---|---|---|---:|---:|---:|---|
 | 2026-12-15 | Portfolio scope | Съобщено от собственика | Премахнати два репозитория без реална ETL функционалност | — | — | — | Промяна в обхвата, без преоценяване на останалите проекти. |
+| 2026-12-15 (R2) | Weather Route (formerly weather-forecast) | [Features](https://github.com/kalinpetrovbg/Weather-Route/commit/256b13e8ca7b2677eadef06774350ee29024f9d8), [deploy commit](https://github.com/kalinpetrovbg/Weather-Route/commit/f06e6c2fb9eaee22219a023259b7e0782cc6bb13), [CI/deploy success](https://github.com/kalinpetrovbg/Weather-Route/actions/runs/49516527518) | Маршрутни прогнози по ETA, алтернативи, междинни точки, тестове, двуезично демо и документация | +4.3 | +3.3 | +5.5 | Разширена функционалност и проверен CI/deploy; ранг 14 → 7. |
+| 2026-12-15 (R2) | Portfolio | [Weather Route link/metadata](https://github.com/kalinpetrovbg/Portfolio/commit/178de8660ed4b191598e28f239495c6a14a60afb) | Обновена карта, лого и URL; регистър на оценките | 0.0 | 0.0 | 0.0 | Няма достатъчна промяна за индивидуална преоценка; останала е карта към изтрит AirFlow ETL. |
 
 #### Правила за бъдеща оценка
 
