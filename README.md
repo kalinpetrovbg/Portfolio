@@ -34,6 +34,8 @@ After deployment, the Cloudflare dashboard provides a public URL. A purchased do
 
 Edit the project cards in `site/index.html`. The current portfolio includes public personal projects, selected private engineering projects and the Umera AI-first ERP platform, linked through its public product website. SoftUni coursework is represented by the two original certificates, not project cards. Private projects are described without exposing source code or linking to inaccessible repositories. The footer links to this portfolio source. Research-stage projects are labeled accordingly.
 
+The Weather Route card uses the original Android store icon (`site/images/projects/weather-route-app-icon.png`). The previous cloud-and-sun logo is preserved unchanged at `site/images/projects/weather-route-logo.svg` for future use.
+
 ## Deployment roadmap
 
 The main portfolio is deployed through Cloudflare Pages (project `portfolio`). Project availability labels distinguish existing websites from planned demonstrations. The target is zero incremental hosting cost wherever practical, using provider free tiers within their limits. No unprovisioned subdomain is linked as live.
@@ -50,7 +52,7 @@ The main portfolio is deployed through Cloudflare Pages (project `portfolio`). P
 | VisitTurkey | Review Django security and persistent database before deployment |
 | KalinBet | Private event-driven iGaming engineering prototype; no public demo |
 | [DrawAsPro](https://kalinpetrovbg.github.io/Draw-As-Pro/) | Browser-based diagram editor with nested diagrams, sketch recognition and visual history. [Source code](https://github.com/kalinpetrovbg/Draw-As-Pro) |
-| [Weather Route](https://kalinpetrovbg.github.io/Weather-Route/) | Weather-aware road trip planner with arrival-time forecasts, alternative routes and a live demo; review public provider terms before scaling |
+| [Weather Route](https://kalinpetrovbg.github.io/Weather-Route/) | Weather-aware road trip planner for web and Android, with arrival-time forecasts, alternative routes and city forecasts; [Android APK](https://github.com/kalinpetrovbg/Weather-Route/releases); review public provider terms before scaling |
 | [AskMyPDF](https://kalinpetrovbg.github.io/Ask-My-PDF/) | Live browser edition; optional local AI models require compatible hardware. [GitHub](https://github.com/kalinpetrovbg/Ask-My-PDF) |
 
 Hosting accounts, credentials, DNS and live endpoints must be verified before changing any availability labels. Free-tier limits and pricing may change. CV, LinkedIn and AWS verification links are intentionally not invented.
