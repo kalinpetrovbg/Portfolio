@@ -43,7 +43,7 @@
     },
     {
       "name": "DrawAsPro",
-      "stage": "Web & Android",
+      "stage": "Web and Mobile",
       "availability": "Live web app · Android APK available",
       "url": "https://kalinpetrovbg.github.io/Draw-As-Pro/",
       "description": "Draw flowcharts in your browser, turn sketches into shapes and explore nested diagrams as you zoom. Compare saved versions and restore individual changes.",
@@ -60,7 +60,7 @@
     },
     {
       "name": "Weather Route",
-      "stage": "Web & Android",
+      "stage": "Web and Mobile",
       "availability": "Live web app · Android APK available",
       "url": "https://kalinpetrovbg.github.io/Weather-Route/",
       "description": "A weather-aware road trip planner with arrival-time forecasts, alternative routes, departure-time comparisons and weather hazard advisories. Includes city forecasts and location detection.",
