@@ -163,6 +163,24 @@
       "visibility": "public",
       "url": "https://kalinpetrovbg.github.io/Ask-My-PDF/",
       "github": "https://github.com/kalinpetrovbg/Ask-My-PDF"
+    },
+    {
+      "name": "Addiction Tracker",
+      "stage": "Web & mobile",
+      "availability": "Early release",
+      "url": "https://kalinpetrovbg.github.io/Addiction-Tracker/",
+      "description": "An offline-first habit and addiction tracker with live streak counters, estimated savings, personal bests and milestones. Progress stays on your device.",
+      "logo": "https://github.com/kalinpetrovbg/Addiction-Tracker/blob/main/frontend/web/icons/Icon-192.png?raw=true",
+      "technologies": [
+        "Flutter",
+        "Dart",
+        "Python",
+        "FastAPI",
+        "SQLite",
+        "WebAssembly"
+      ],
+      "github": "https://github.com/kalinpetrovbg/Addiction-Tracker",
+      "android_builds": "https://github.com/kalinpetrovbg/Addiction-Tracker/actions/workflows/android.yml"
     }
   ],
   "certifications": [
