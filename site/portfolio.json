@@ -169,7 +169,7 @@
       "stage": "Web & Android",
       "availability": "Early release",
       "url": "https://kalinpetrovbg.github.io/Addiction-Tracker/",
-      "description": "An offline-first habit and addiction tracker with live streak counters, estimated savings, personal bests and milestones. Progress stays on your device.",
+      "description": "A habit and addiction tracker with live streak counters, estimated savings, personal bests and milestones. Progress stays on your device.",
       "logo": "https://github.com/kalinpetrovbg/Addiction-Tracker/blob/main/frontend/web/icons/Icon-192.png?raw=true",
       "technologies": [
         "Flutter",
