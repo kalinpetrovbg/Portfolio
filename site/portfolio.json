@@ -62,7 +62,7 @@
       "stage": "Web & Android",
       "availability": "Live web app · Android APK available",
       "url": "https://kalinpetrovbg.github.io/Weather-Route/",
-      "description": "A weather-aware road trip planner with arrival-time forecasts, alternative routes, departure-time comparisons and weather hazard advisories. Includes city forecasts and location detection, with saved favorites on Android.",
+      "description": "A weather-aware road trip planner with arrival-time forecasts, alternative routes, departure-time comparisons and weather hazard advisories. Includes city forecasts and location detection.",
       "logo": "https://kalin-petrov.com/images/projects/weather-route-app-icon.png",
       "technologies": [
         "Python",
