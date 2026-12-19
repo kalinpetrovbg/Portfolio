@@ -43,8 +43,8 @@
     },
     {
       "name": "DrawAsPro",
-      "stage": "Diagram editor",
-      "availability": "Live editor",
+      "stage": "Web & Android",
+      "availability": "Live web app · Android APK available",
       "url": "https://kalinpetrovbg.github.io/Draw-As-Pro/",
       "description": "Draw flowcharts in your browser, turn sketches into shapes and explore nested diagrams as you zoom. Compare saved versions and restore individual changes.",
       "logo": "https://kalin-petrov.com/images/projects/drawaspro.svg",
@@ -55,7 +55,8 @@
         "IndexedDB",
         "Dagre"
       ],
-      "github": "https://github.com/kalinpetrovbg/Draw-As-Pro"
+      "github": "https://github.com/kalinpetrovbg/Draw-As-Pro",
+      "android_download": "https://github.com/kalinpetrovbg/Draw-As-Pro/releases"
     },
     {
       "name": "Weather Route",

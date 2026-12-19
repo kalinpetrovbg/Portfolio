@@ -51,7 +51,7 @@ The main portfolio is deployed through Cloudflare Pages (project `portfolio`). P
 | Football Manager | Live web game at [pythonmanager.duckdns.org](https://pythonmanager.duckdns.org/); Android version available for testing |
 | VisitTurkey | Review Django security and persistent database before deployment |
 | KalinBet | Private event-driven iGaming engineering prototype; no public demo |
-| [DrawAsPro](https://kalinpetrovbg.github.io/Draw-As-Pro/) | Browser-based diagram editor with nested diagrams, sketch recognition and visual history. [Source code](https://github.com/kalinpetrovbg/Draw-As-Pro) |
+| [DrawAsPro](https://kalinpetrovbg.github.io/Draw-As-Pro/) | Web and Android diagram editor with nested diagrams, sketch recognition and visual history. [Android APK](https://github.com/kalinpetrovbg/Draw-As-Pro/releases) · [Source code](https://github.com/kalinpetrovbg/Draw-As-Pro) |
 | [Weather Route](https://kalinpetrovbg.github.io/Weather-Route/) | Weather-aware road trip planner for web and Android, with arrival-time forecasts, alternative routes and city forecasts; [Android APK](https://github.com/kalinpetrovbg/Weather-Route/releases); review public provider terms before scaling |
 | [AskMyPDF](https://kalinpetrovbg.github.io/Ask-My-PDF/) | Live browser edition; optional local AI models require compatible hardware. [GitHub](https://github.com/kalinpetrovbg/Ask-My-PDF) |
 
