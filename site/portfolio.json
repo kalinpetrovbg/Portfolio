@@ -100,7 +100,7 @@
       "name": "Job Hunt Scraper",
       "stage": "Automation",
       "availability": "DEV.BG listings",
-      "url": "https://kalinpetrovbg.github.io/job-hunt-scraper/",
+      "url": "https://kalinpetrovbg.github.io/Job-Hunt-Scraper/",
       "description": "Search a snapshot of Python jobs from DEV.BG. Filter by company or work mode and open the original listing for details.",
       "logo": "https://kalin-petrov.com/images/projects/job-hunt-scraper-logo.png",
       "technologies": [
@@ -109,7 +109,7 @@
         "JavaScript",
         "GitHub Actions"
       ],
-      "github": "https://github.com/kalinpetrovbg/job-hunt-scraper"
+      "github": "https://github.com/kalinpetrovbg/Job-Hunt-Scraper"
     },
     {
       "name": "KalinBet",
