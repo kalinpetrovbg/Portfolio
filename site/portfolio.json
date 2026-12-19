@@ -111,13 +111,6 @@
       "github": "https://github.com/kalinpetrovbg/job-hunt-scraper"
     },
     {
-      "name": "VisitTurkey",
-      "stage": "Web application",
-      "availability": "Hosted application planned",
-      "url": "https://github.com/kalinpetrovbg/Django-VisitTurkey",
-      "logo": "https://kalin-petrov.com/images/projects/visitturkey-logo.png"
-    },
-    {
       "name": "KalinBet",
       "stage": "Engineering prototype",
       "availability": "Private repository · no public demo",
@@ -181,6 +174,13 @@
       ],
       "github": "https://github.com/kalinpetrovbg/Addiction-Tracker",
       "android_builds": "https://github.com/kalinpetrovbg/Addiction-Tracker/actions/workflows/android.yml"
+    },
+    {
+      "name": "VisitTurkey",
+      "stage": "Web application",
+      "availability": "Hosted application planned",
+      "url": "https://github.com/kalinpetrovbg/Django-VisitTurkey",
+      "logo": "https://kalin-petrov.com/images/projects/visitturkey-logo.png"
     }
   ],
   "certifications": [
