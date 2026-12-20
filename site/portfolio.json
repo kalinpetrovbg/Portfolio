@@ -81,20 +81,21 @@
       "android_download": "https://github.com/kalinpetrovbg/Weather-Route/releases"
     },
     {
-      "name": "MovieML",
-      "stage": "Release candidate",
-      "availability": "Live demo available",
-      "url": "https://movieml.kalin-petrov.com/",
-      "description": "A machine learning-powered movie recommendation platform featuring hybrid recommendation algorithms, semantic search, adaptive personalization and explainable recommendations.",
-      "logo": "https://kalin-petrov.com/images/projects/movieml.svg",
+      "name": "DirtyBytes",
+      "stage": "Web & Windows",
+      "availability": "Web app · Windows desktop",
+      "url": "https://kalinpetrovbg.github.io/DirtyBytes/",
+      "description": "An intelligent AI-powered media scanner that detects nudity, pornography and sexually explicit content in both images and videos. It automatically flags sensitive media using local AI processing, so your files never leave your device.",
       "technologies": [
         "Python",
-        "FastAPI",
-        "PostgreSQL",
-        "pgvector",
-        "Machine Learning"
+        "JavaScript",
+        "ONNX Runtime",
+        "Falconsai",
+        "NudeNet",
+        "DirectML"
       ],
-      "github": "https://github.com/kalinpetrovbg/MovieML"
+      "github": "https://github.com/kalinpetrovbg/DirtyBytes",
+      "visibility": "public"
     },
     {
       "name": "Job Hunt Scraper",
@@ -179,21 +180,20 @@
       "android_builds": "https://github.com/kalinpetrovbg/Addiction-Tracker/actions/workflows/android.yml"
     },
     {
-      "name": "DirtyBytes",
-      "stage": "Web & Windows",
-      "availability": "Web app · Windows desktop",
-      "url": "https://kalinpetrovbg.github.io/DirtyBytes/",
-      "description": "An intelligent AI-powered media scanner that detects nudity, pornography and sexually explicit content in both images and videos. It automatically flags sensitive media using local AI processing, so your files never leave your device.",
+      "name": "MovieML",
+      "stage": "Release candidate",
+      "availability": "Live demo available",
+      "url": "https://movieml.kalin-petrov.com/",
+      "description": "A machine learning-powered movie recommendation platform featuring hybrid recommendation algorithms, semantic search, adaptive personalization and explainable recommendations.",
+      "logo": "https://kalin-petrov.com/images/projects/movieml.svg",
       "technologies": [
         "Python",
-        "JavaScript",
-        "ONNX Runtime",
-        "Falconsai",
-        "NudeNet",
-        "DirectML"
+        "FastAPI",
+        "PostgreSQL",
+        "pgvector",
+        "Machine Learning"
       ],
-      "github": "https://github.com/kalinpetrovbg/DirtyBytes",
-      "visibility": "public"
+      "github": "https://github.com/kalinpetrovbg/MovieML"
     },
     {
       "name": "VisitTurkey",
