@@ -114,7 +114,8 @@
     {
       "name": "KalinBet",
       "stage": "Engineering prototype",
-      "availability": "Private repository · no public demo",
+      "availability": "Public repository · no public demo",
+      "url": "https://github.com/kalinpetrovbg/Kalin-Bet",
       "description": "An event-driven iGaming platform prototype combining transactional game services, wallet accounting, streaming analytics and system observability.",
       "logo": "https://kalin-petrov.com/images/projects/kalinbet.svg",
       "technologies": [
@@ -129,7 +130,8 @@
         "Prometheus",
         "Grafana"
       ],
-      "visibility": "private"
+      "github": "https://github.com/kalinpetrovbg/Kalin-Bet",
+      "visibility": "public"
     },
     {
       "name": "RandomDB",
