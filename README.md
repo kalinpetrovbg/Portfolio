@@ -1,6 +1,6 @@
 # Kalin Petrov — Portfolio
 
-A responsive professional portfolio with 12 personal projects, experience, skills and certifications. The new static site lives in `site/` and uses HTML, CSS and original inline SVG concept illustrations (not product screenshots). No framework, JavaScript, build step or runtime dependencies are required. The previous Streamlit implementation remains in the repository.
+A responsive professional portfolio with 14 personal projects, experience, skills and certifications. The new static site lives in `site/` and uses HTML, CSS and original inline SVG concept illustrations (not product screenshots). No framework, JavaScript, build step or runtime dependencies are required. The previous Streamlit implementation remains in the repository.
 
 ## Local preview
 
@@ -49,6 +49,7 @@ The main portfolio is deployed through Cloudflare Pages (project `portfolio`). P
 | MovieML | Machine learning recommendation platform; 1.0.0 release candidate; live demo at [movieml.kalin-petrov.com](https://movieml.kalin-petrov.com/); production acceptance pending |
 | Job Hunt Scraper | Review source terms and create a safe demo |
 | Football Manager | Live web game at [pythonmanager.duckdns.org](https://pythonmanager.duckdns.org/); Android version available for testing |
+| [DirtyBytes](https://kalinpetrovbg.github.io/DirtyBytes/) | AI-powered image and video content scanner for web and Windows; runs locally using Falconsai and NudeNet. [GitHub](https://github.com/kalinpetrovbg/DirtyBytes) |
 | VisitTurkey | Review Django security and persistent database before deployment |
 | [KalinBet](https://github.com/kalinpetrovbg/Kalin-Bet) | Public event-driven iGaming engineering prototype; no public demo |
 | [DrawAsPro](https://kalinpetrovbg.github.io/Draw-As-Pro/) | Web and Android diagram editor with nested diagrams, sketch recognition and visual history. [Android APK](https://github.com/kalinpetrovbg/Draw-As-Pro/releases) · [Source code](https://github.com/kalinpetrovbg/Draw-As-Pro) |

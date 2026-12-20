@@ -40,6 +40,7 @@
 - [AskMyPDF](https://kalinpetrovbg.github.io/Ask-My-PDF/): A PDF question-answering application with local document extraction, semantic search and optional on-device AI answers, with page-level sources. Built with Python, Streamlit, JavaScript, PDF.js, FAISS, Transformers.js, WebLLM and WebGPU. [GitHub](https://github.com/kalinpetrovbg/Ask-My-PDF).
 
 - [Addiction Tracker](https://kalinpetrovbg.github.io/Addiction-Tracker/): A habit and addiction tracker with live streak counters, estimated savings, personal bests and milestones. Progress stays on your device. Built with Flutter, Dart, Python, FastAPI, SQLite and WebAssembly. [Android APK](https://github.com/kalinpetrovbg/Addiction-Tracker/actions/workflows/android.yml), [GitHub](https://github.com/kalinpetrovbg/Addiction-Tracker).
+- [DirtyBytes](https://kalinpetrovbg.github.io/DirtyBytes/): An intelligent AI-powered media scanner that detects nudity, pornography and sexually explicit content in both images and videos. It automatically flags sensitive media using local AI processing, so your files never leave your device. Available as a web application and Windows desktop application. Built with Python, JavaScript, ONNX Runtime, Falconsai, NudeNet, DirectML. [GitHub](https://github.com/kalinpetrovbg/DirtyBytes).
 - [VisitTurkey](https://github.com/kalinpetrovbg/Django-VisitTurkey): Web application; Hosted application planned.
 
 ## Credentials

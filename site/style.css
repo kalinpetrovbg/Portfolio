@@ -47,3 +47,6 @@
 /* Compact horizontal wordmarks for projects 07–11. */
 .grid .compact-logo-art .brand-art-frame img{max-width:min(100%,180px);max-height:76px}
 @media(max-width:550px){.grid .compact-logo-art .brand-art-frame img{max-width:min(100%,160px);max-height:66px}}
+
+/* DirtyBytes uses the DB monogram and blue accent from its web app. */
+.dirtybytes-wordmark{display:flex;align-items:center;justify-content:center;gap:8px;font-size:clamp(16px,2.2vw,24px);font-weight:750;letter-spacing:-.7px;color:#f2f6fc;white-space:nowrap}.dirtybytes-mark{display:grid;place-items:center;flex:none;width:44px;height:44px;border-radius:12px;background:#294b7b;color:#fff;font-size:17px;letter-spacing:-.9px;box-shadow:0 3px 7px #080c1840}.dirtybytes-accent{color:#8eb8ef}

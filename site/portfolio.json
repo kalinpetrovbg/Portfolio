@@ -179,6 +179,23 @@
       "android_builds": "https://github.com/kalinpetrovbg/Addiction-Tracker/actions/workflows/android.yml"
     },
     {
+      "name": "DirtyBytes",
+      "stage": "Web & Windows",
+      "availability": "Web app · Windows desktop",
+      "url": "https://kalinpetrovbg.github.io/DirtyBytes/",
+      "description": "An intelligent AI-powered media scanner that detects nudity, pornography and sexually explicit content in both images and videos. It automatically flags sensitive media using local AI processing, so your files never leave your device.",
+      "technologies": [
+        "Python",
+        "JavaScript",
+        "ONNX Runtime",
+        "Falconsai",
+        "NudeNet",
+        "DirectML"
+      ],
+      "github": "https://github.com/kalinpetrovbg/DirtyBytes",
+      "visibility": "public"
+    },
+    {
       "name": "VisitTurkey",
       "stage": "Web application",
       "availability": "Hosted application planned",
